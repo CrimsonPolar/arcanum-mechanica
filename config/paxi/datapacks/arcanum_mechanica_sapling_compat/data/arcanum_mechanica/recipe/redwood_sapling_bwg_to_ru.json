@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "arcanum_mechanica_redwood_sapling",
+  "ingredients": [
+    {
+      "item": "biomeswevegone:redwood_sapling"
+    }
+  ],
+  "result": {
+    "id": "regions_unexplored:redwood_sapling",
+    "count": 1
+  }
+}

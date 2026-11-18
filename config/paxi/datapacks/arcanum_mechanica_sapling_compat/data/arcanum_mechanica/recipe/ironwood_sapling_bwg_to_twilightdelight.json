@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "arcanum_mechanica_ironwood_sapling",
+  "ingredients": [
+    {
+      "item": "biomeswevegone:ironwood_sapling"
+    }
+  ],
+  "result": {
+    "id": "twilightdelight:ironwood_sapling",
+    "count": 1
+  }
+}

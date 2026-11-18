@@ -1,0 +1,13 @@
+name = "New Glowing Ores"
+filename = "NewGlowingOres-§6[Default]§r.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "694c41d68a708fcc9af534443fd4d06a0d38d620"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5836467
+project-id = 597127

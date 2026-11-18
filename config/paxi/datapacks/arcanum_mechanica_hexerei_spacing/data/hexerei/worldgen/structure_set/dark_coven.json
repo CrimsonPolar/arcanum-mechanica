@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "hexerei:dark_coven",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "yungsapi:enhanced_random_spread",
+    "salt": 2124767140,
+    "spacing": 29,
+    "separation": 11,
+    "enhanced_exclusion_zone": {
+      "other_set": "#arcanum_mechanica:hexerei_dark_coven_avoid",
+      "chunk_count": 10
+    }
+  }
+}

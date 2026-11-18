@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "hexerei:baba_yaga_hut",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "yungsapi:enhanced_random_spread",
+    "salt": 2860638,
+    "spacing": 100,
+    "separation": 95,
+    "enhanced_exclusion_zone": {
+      "other_set": "#arcanum_mechanica:hexerei_baba_yaga_hut_avoid",
+      "chunk_count": 10
+    }
+  }
+}

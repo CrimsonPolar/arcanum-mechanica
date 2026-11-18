@@ -1,0 +1,7 @@
+#Server Settings
+[server]
+
+	#Settings for Spawning Entities with Backpack
+	[server.entityBackpackAdditions]
+		#Chance of an entity spawning with Backpack
+		chance = 0.0

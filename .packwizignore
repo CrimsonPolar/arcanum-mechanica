@@ -1,0 +1,6 @@
+# Repo files that must not be installed into players' .minecraft
+README.md
+instance.cfg
+*.log
+/.git
+.gitignore

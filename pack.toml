@@ -1,0 +1,13 @@
+name = "Arcanum Mechanica"
+author = "Mason Mann"
+version = "0.1.0-alpha"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2163ed8a26da7737d8c35116e8daeee3fe5d0a0e31c51739cef8b379e665e8df"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"

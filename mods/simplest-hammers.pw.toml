@@ -1,0 +1,13 @@
+name = "Simplest Hammers"
+filename = "simplest_hammers-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a80f3e9a16970d4ef111344b43f9fdbf35436472"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6097024
+project-id = 982105

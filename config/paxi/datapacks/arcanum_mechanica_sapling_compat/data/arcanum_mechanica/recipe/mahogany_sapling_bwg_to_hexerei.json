@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "arcanum_mechanica_mahogany_sapling",
+  "ingredients": [
+    {
+      "item": "biomeswevegone:mahogany_sapling"
+    }
+  ],
+  "result": {
+    "id": "hexerei:mahogany_sapling",
+    "count": 1
+  }
+}

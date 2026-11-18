@@ -1,0 +1,13 @@
+name = "Ars Sable"
+filename = "ars_sable-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8d2def0a145f7a65e8d8d91b158b703cef9c6b7b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9737994
+project-id = 1565815

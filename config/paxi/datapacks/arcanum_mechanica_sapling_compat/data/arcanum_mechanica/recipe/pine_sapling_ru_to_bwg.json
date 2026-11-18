@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "arcanum_mechanica_pine_sapling",
+  "ingredients": [
+    {
+      "item": "regions_unexplored:pine_sapling"
+    }
+  ],
+  "result": {
+    "id": "biomeswevegone:pine_sapling",
+    "count": 1
+  }
+}

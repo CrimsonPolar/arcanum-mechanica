@@ -1,0 +1,13 @@
+name = "Simplest Excavators"
+filename = "simplest_excavators-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ca361286197919d06af34e4e96fc8becde4ff005"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6127614
+project-id = 983663

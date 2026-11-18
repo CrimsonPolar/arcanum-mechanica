@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "arcanum_mechanica_baobab_sapling",
+  "ingredients": [
+    {
+      "item": "biomeswevegone:baobab_sapling"
+    }
+  ],
+  "result": {
+    "id": "regions_unexplored:baobab_sapling",
+    "count": 1
+  }
+}

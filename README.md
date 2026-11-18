@@ -1,0 +1,292 @@
+# Arcanum Mechanica
+
+Magic-focused modpack for Minecraft 1.21.1 on NeoForge 21.1.266.
+
+## Requirements
+
+- **Java 21.**
+- **6–8 GB of RAM** allocated to the game is recommended.
+
+## Installation
+
+Download the modpack zip (for example `Arcanum Mechanica-0.1.0-alpha.zip`) from the assets of the [latest release](https://github.com/CrimsonPolar/magecraft/releases/latest). You do not need to unzip it. Launchers will import the zip directly.
+
+### Prism Launcher (Recommended)
+
+1. Click **Add Instance**, then choose **Import** on the left.
+2. Click **Browse**, select the zip, and click **OK**. Prism downloads NeoForge and all mods.
+3. Select the new **Arcanum Mechanica** instance and click **Edit**, then open **Settings**.
+4. On the **Java** tab, check **Memory** and set **Maximum memory allocation** to 6144–8192 MiB.
+5. Close the window and click **Launch**.
+
+### CurseForge
+
+1. Open **Minecraft** in the CurseForge app.
+2. Go to **My Modpacks** and select **Import**.
+3. Select **Choose .zip file** and find the zip you downloaded.
+4. Right-click on the profile and select **Profile Options**.
+5. Under **Memory Settings**, select **Custom RAM Allocation**. Allocate an amount between 6144 and 8192MB. Select **Done**.
+6. Click **Play** on the profile.
+
+To update, import the zip from the new release the same way. Always back up your `saves` folder before updating.
+
+## Mods
+
+Library mods that only exist to support other mods are not listed.
+
+### Magic
+
+- [**Ars Nouveau**](https://www.curseforge.com/projects/401955): craft your own spells from glyphs, with familiars, rituals, and mana-powered automation.
+  - [**Ars Elemental**](https://www.curseforge.com/projects/561470): elemental schools, foci, and armor.
+  - [**Ars Affinity**](https://www.curseforge.com/projects/1319260): perks for specializing in a school of magic.
+  - [**Ars Additions**](https://www.curseforge.com/projects/974408): New structures, decorations, spell glyphs, automation tools, and QoL items.
+  - [**StarbuncleMania**](https://www.curseforge.com/projects/746215): more jobs for Starbuncles and other familiars.
+  - [**Ars Creo**](https://www.curseforge.com/projects/575698) and [**Ars Technica**](https://www.curseforge.com/projects/1096161): Create integration and tech-magic items.
+  - [**Ars Sable**](https://www.curseforge.com/projects/1565815): compatibility with Create Aeronautics' physics.
+  - [**Ars 'n Spells**](https://www.curseforge.com/projects/1447914): links Ars Nouveau and Iron's Spells 'n Spellbooks.
+- [**Iron's Spells 'n Spellbooks**](https://www.curseforge.com/projects/855414): spellbooks, scrolls, schools of magic and spellcasting bosses.
+- [**Hexerei**](https://www.curseforge.com/projects/548599): witchcraft with herbs, cauldron brewing, brooms, and witchy decor.
+- [**Relics**](https://www.curseforge.com/projects/445274): rare artifacts that level up as you use them.
+  - [**Reliquified Ars Nouveau**](https://www.curseforge.com/projects/1196449) and [**Reliquified Iron's Spells 'n Spellbooks**](https://www.curseforge.com/projects/1216851): relics for each magic mod.
+
+### Technology
+
+- [**Create**](https://www.curseforge.com/projects/328085): mechanical contraptions, from simple machines to full factories.
+  - [**Create Aeronautics**](https://www.curseforge.com/projects/676721) and [**Automated Logistics**](https://www.curseforge.com/projects/1537420): physics-based airships and the logistics to automate them.
+  - [**Enchantment Industry**](https://www.curseforge.com/projects/688768): automated enchanting and experience handling.
+  - [**Ultimate Factory**](https://www.curseforge.com/projects/978125): recipes for making resources renewable.
+  - [**Aquatic Ambitions**](https://www.curseforge.com/projects/1005676): underwater machines and diving gear.
+  - [**Central Kitchen**](https://www.curseforge.com/projects/820977) and [**Slice & Dice**](https://www.curseforge.com/projects/659674): automated Farmer's Delight cooking.
+  - [**Bells & Whistles**](https://www.curseforge.com/projects/905040), [**Connected**](https://www.curseforge.com/projects/947914), [**Copycats+**](https://www.curseforge.com/projects/968398) and [**Create Deco**](https://www.curseforge.com/projects/509285): extra components and decorative blocks.
+
+### Exploration and world generation
+
+- [**Oh The Biomes We've Gone**](https://www.curseforge.com/projects/1070751), [**Regions Unexplored**](https://www.curseforge.com/projects/659110) and [**Geophilic**](https://www.curseforge.com/projects/711216): new and overhauled biomes.
+- **YUNG's** [Better Dungeons](https://www.curseforge.com/projects/1015112), [Better Mineshafts](https://www.curseforge.com/projects/1015096), [Better Strongholds](https://www.curseforge.com/projects/1015105), [Better Desert Temples](https://www.curseforge.com/projects/1015114), [Better Jungle Temples](https://www.curseforge.com/projects/1015123), [Better Witch Huts](https://www.curseforge.com/projects/1015144), [Better Nether Fortresses](https://www.curseforge.com/projects/1015118), [Better Ocean Monuments](https://www.curseforge.com/projects/1015115), [Better End Island](https://www.curseforge.com/projects/1015127), [Bridges](https://www.curseforge.com/projects/1015149), [Extras](https://www.curseforge.com/projects/1015146) and [Cave Biomes](https://www.curseforge.com/projects/1111586): overhauled structures and caves.
+- [**Towers of the Wild**](https://www.curseforge.com/projects/859365): Adds BoTW style towers around the map with loot and a waystone at the top of each one.
+- [**Better Villages**](https://www.curseforge.com/projects/525480): nicer villages, pretty self explanatory.
+- [**The Twilight Forest**](https://www.curseforge.com/projects/227639): a brand new dimension with bosses and dungeons.
+- [**L_Ender's Cataclysm**](https://www.curseforge.com/projects/551586): challenging bosses and their structures.
+- [**Enhanced Celestials**](https://www.curseforge.com/projects/1621796): lunar events such as blood moons and harvest moons.
+- [**Lootr**](https://www.curseforge.com/projects/361276): every player gets their own loot from structure chests.
+- [**Waystones**](https://www.curseforge.com/projects/245755): teleport between waystones you have found.
+
+### Creatures
+
+- [**Naturalist**](https://www.curseforge.com/projects/627986): tons of new wildlife (Some are even tameable!)
+- [**Aquaculture 2**](https://www.curseforge.com/projects/60028): new fish, fishing rods and fishing loot.
+- [**Friends & Foes**](https://www.curseforge.com/projects/602059): mob vote mobs that were never added.
+- [**Vanilla Backport**](https://www.curseforge.com/projects/417430): features from newer Minecraft versions, such as the copper golem.
+- [**Ribbits**](https://www.curseforge.com/projects/622967): cute af frog villages in swamps.
+- [**Goblin Traders**](https://www.curseforge.com/projects/363703): rare traveling traders in caves and the nether.
+- [**Ghosts**](https://www.curseforge.com/projects/602665): adds some friendly ghosts that sometimes spawn at night.
+
+### Food
+
+- [**Farmer's Delight**](https://www.curseforge.com/projects/398521): farming and cooking.
+  - [**Aquaculture Delight**](https://www.curseforge.com/projects/961988), [**Naturalist Delight**](https://www.curseforge.com/projects/1236964), [**Cataclysm Delight**](https://www.curseforge.com/projects/1165928) and [**Twilight's Flavors & Delight**](https://www.curseforge.com/projects/871735): cooking with ingredients from those mods.
+
+### Storage
+
+- [**Sophisticated Backpacks**](https://www.curseforge.com/projects/422301) and [**Sophisticated Storage**](https://www.curseforge.com/projects/619320): upgradable backpacks, chests, and barrels.
+  - Addons: [**Backpacks Create Integration**](https://www.curseforge.com/projects/1238567), [**Storage Create Integration**](https://www.curseforge.com/projects/1226755), [**Storage in Motion**](https://www.curseforge.com/projects/1166930) and [**Item Actions**](https://www.curseforge.com/projects/1419142).
+
+### Visuals
+
+- [**Iris**](https://www.curseforge.com/projects/455508) with the [**Complementary Reimagined**](https://www.curseforge.com/projects/627557) shader, and [**Enhanced Celestials Shader Support**](https://www.curseforge.com/projects/1621851).
+- [**Fresh Animations**](https://www.curseforge.com/projects/453763) and [**Fresh Animations Player Extension**](https://www.curseforge.com/projects/1281029) (through [**Entity Model Features**](https://www.curseforge.com/projects/844662) and [**Entity Texture Features**](https://www.curseforge.com/projects/568563)), [**Continuity**](https://www.curseforge.com/projects/531351) connected textures, and [**Subtle Effects**](https://www.curseforge.com/projects/1023913) ambient particles.
+- Resource packs: [**Cataclysm Reimagined**](https://www.curseforge.com/projects/1212044), [**Cubic Sun & Moon**](https://www.curseforge.com/projects/1241234), [**New Glowing Ores**](https://www.curseforge.com/projects/597127) and [**Brass-ified Create Style Ars Nouveau**](https://www.curseforge.com/projects/934703).
+
+### Quality of life
+
+- [**JEI**](https://www.curseforge.com/projects/238222) and [**Just Enough Resources**](https://www.curseforge.com/projects/240630): recipe and drop lookup.
+- [**Jade**](https://www.curseforge.com/projects/324717): shows what you are looking at.
+- [**AppleSkin**](https://www.curseforge.com/projects/248787): hunger and saturation details.
+- [**Enchantment Descriptions**](https://www.curseforge.com/projects/250419): explains enchantments in tooltips.
+- [**Xaero's Minimap**](https://www.curseforge.com/projects/263420) and [**Xaero's World Map**](https://www.curseforge.com/projects/317780).
+- [**Explorer's Compass**](https://www.curseforge.com/projects/491794) and [**Nature's Compass**](https://www.curseforge.com/projects/252848): locate structures and biomes.
+- [**Corpse**](https://www.curseforge.com/projects/316582): keeps your items in a corpse when you die.
+  - Curios items, such as relics, go to the corpse's **Additional Items** page and are not drawn on the corpse's body. [**Corpse x Curios API Compat**](https://www.curseforge.com/projects/1138130) puts them back in their original slots when you press **Transfer Items**.
+- [**Inventory Essentials**](https://www.curseforge.com/projects/368825): faster inventory management.
+- [**Polymorph**](https://www.curseforge.com/projects/388800): choose between conflicting recipes.
+- [**Dis-Enchanting Table**](https://www.curseforge.com/projects/933354): move enchantments onto books.
+- [**Tree Harvester**](https://www.curseforge.com/projects/367178) and [**Leaves Be Gone**](https://www.curseforge.com/projects/686435): faster tree chopping
+- [**Simplest Hammers**](https://www.curseforge.com/projects/982105) and [**Simplest Excavators**](https://www.curseforge.com/projects/983663): Adds the incredible hammer and excavator tools to mine/dig 3x3 with ease.
+- [**Chipped**](https://www.curseforge.com/projects/456956): decorative variants of vanilla blocks.
+- [**Ping Wheel**](https://www.curseforge.com/projects/734339), [**Chat Heads**](https://www.curseforge.com/projects/407206), [**Emojiful**](https://www.curseforge.com/projects/284324) and [**Essential**](https://www.curseforge.com/projects/546670): multiplayer communication and hosting.
+- [**Pick Up Notifier**](https://www.curseforge.com/projects/351441), [**Controlling**](https://www.curseforge.com/projects/250398), [**YUNG's Menu Tweaks**](https://www.curseforge.com/projects/1015152), [**Fast Item Frames**](https://www.curseforge.com/projects/1210171) and [**Fast Paintings**](https://www.curseforge.com/projects/883287): smaller tweaks.
+- [**No Chat Reports**](https://www.curseforge.com/projects/634062): removes chat reporting.
+- Performance: [**Sodium**](https://www.curseforge.com/projects/394468), [**Lithium**](https://www.curseforge.com/projects/360438), [**ModernFix**](https://www.curseforge.com/projects/790626), [**FerriteCore**](https://www.curseforge.com/projects/429235), [**ImmediatelyFast**](https://www.curseforge.com/projects/686911), [**Entity Culling**](https://www.curseforge.com/projects/448233), [**Dynamic FPS**](https://www.curseforge.com/projects/335493), [**Create Better FPS**](https://www.curseforge.com/projects/1217518), [**Particle Core**](https://www.curseforge.com/projects/985426), [**Clumps**](https://www.curseforge.com/projects/256717) and [**AllTheLeaks**](https://www.curseforge.com/projects/1091339).
+
+## Configuration changes
+
+Arcanum Mechanica changes the settings below. Settings that are not listed use the mod's default value.
+Paxi loads the datapacks in `config/paxi/datapacks` into every world automatically.
+
+### Aquaculture 2 and Naturalist
+
+Both mods add catfish, piranhas, and jellyfish. The `arcanum_mechanica_fish_compat` datapack removes the conflict, preferring the naturalist mobs:
+
+- Aquaculture catfish, piranhas, and jellyfish do not spawn. Naturalist's versions spawn instead.
+- Fishing with Aquaculture gives Naturalist catfish and piranhas instead of Aquaculture's.
+- Aquaculture catfish and piranha mobs drop their Naturalist equivalents.
+  - This is an escape hatch in case they can still somehow be acquired.
+- Naturalist jellyfish now drop the Aquaculture jellyfish item instead of slime balls. Note that this item can be smelted into slime balls.
+- Both mods' catfish and piranhas can be cooked into Naturalist cooked fish in a furnace, smoker or
+  campfire.
+- Naturalist catfish and piranhas are tagged as raw fish (`c:foods/raw_catfish`,
+  `c:foods/raw_piranha`), so other mods' recipes accept them. Aquaculture Delight can fillet Naturalist piranhas.
+
+### Enhanced Celestials
+
+`config/enhancedcelestials2core/translations.json`:
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `Translation_Mode` | `AUTOMATIC` | `DISABLED` |
+| `Prompt_Language_When_Translation_Incomplete` | `true` | `false` |
+| `override_existing_translations` | `true` | `false` |
+
+This is to disable an annoying pop-up when creating a new world that asks for translations.
+
+### Friends & Foes
+
+`config/friendsandfoes.json`:
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `enableCopperGolem` | `true` | `false` |
+| `generateCopperGolemWorkstationStructureInVillages` | `true` | `false` |
+| `generateCopperGolemInAncientCity` | `true` | `false` |
+| `enableCopperGolemsInTrialChambers` | `true` | `false` |
+| `enableLightningRodOxidation` | `true` | `false` |
+| `enableCrab` | `true` | `false` |
+| `enableCrabSpawn` | `true` | `false` |
+
+Vanilla Backport provides the copper golem and crab mobs instead.
+
+### Hexerei
+
+The `arcanum_mechanica_hexerei_tags` datapack gives the mahogany, willow, and witch hazel chests the missing `c:chests/wooden` block and item tags. Sophisticated Storage needs this tag to upgrade the chests. Lootr has been configured to not replace them in structures, see [Lootr](#lootr).
+
+Hexerei adds more storage blocks than these chests, but they did not get the same treatment because they have unique storage interfaces. This makes them incompatible with Lootr's replacement and Sohpisticated Storage's upgrades.
+
+The `arcanum_mechanica_hexerei_spacing` datapack stops Hexerei's structures from generating on top of villages. It switches each Hexerei structure set to YUNG's API's `yungsapi:enhanced_random_spread` placement, which can avoid several structure sets at once. Spacing, separation, and salt are unchanged.
+
+| Structure set | Avoids (within 10 chunks) |
+| --- | --- |
+| `dark_coven`, `nature_coven` | Villages |
+| `witch_hut` | Villages, Dark Coven |
+| `baba_yaga_hut`, `owl_post_office` | Villages, Nature Coven |
+
+In Hexerei, the Witch Hut already avoided the Dark Coven, and the Baba Yaga Hut and Owl Post Office already avoided the Nature Coven. The datapack keeps those rules and adds villages.
+
+### Lootr
+
+`config/lootr-common.toml`:
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `loot_modid_blacklist` | `[]` | `["hexerei"]` |
+
+Lootr does not convert containers that use Hexerei's loot tables, so the chests in Hexerei's covens, huts, and post office keep their normal shared loot. Hexerei's structures only use Hexerei's own loot tables.
+
+### New Glowing Ores
+
+New Glowing Ores ships its Create glow textures in `assets/create/textures/` instead of `assets/create/textures/block/`, next to Create's own textures, so zinc ore does not glow. The `arcanum_mechanica_glowing_ores_fix` resource pack in `config/paxi/resourcepacks` contains copies of those textures at the correct paths:
+
+- `zinc_ore_e.png`
+- `deepslate_zinc_ore_e.png`
+- `raw_zinc_block_e.png`
+
+The textures are by GridExpert and are unchanged. They are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the pack includes the license and a credits file. This fix pack will be removed once New Glowing Ores puts the textures in the right folder.
+
+### Oh the Biomes We've Gone
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `eroded_borealis` | `false` | `true` |
+
+Enables the Eroded Borealis biome because I think it's cool :)
+
+| Biome | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `redwood_thicket` | `true` | `false` |
+
+Disables the Redwood Thicket because Regions Unexplored has its own Redwoods and Sparse Redwoods biomes with the same tree. Oh The Biomes We've Gone's redwood sapling can still be made from Regions Unexplored's through the sapling conversions.
+
+### Sapling conversions
+
+Some trees and their biomes were duplicated in the included mods. The `arcanum_mechanica_sapling_compat` datapack adds shapeless recipes that turn one mod's sapling into the other's in both directions. This is so that all wood variants are accessible, even if they don't spawn naturally.
+
+| Sapling | Mods |
+| --- | --- |
+| Baobab, pine, redwood | Oh The Biomes We've Gone ↔ Regions Unexplored |
+| Mahogany | Oh The Biomes We've Gone ↔ Hexerei |
+| Ironwood | Oh The Biomes We've Gone ↔ Twilight Delight |
+
+Only one mod's version of some of these trees grows in the world, so the conversions are the only way to get the other one:
+
+- Baobab grows only in Oh The Biomes We've Gone's Baobab Savanna, because Regions Unexplored's is disabled.
+- Redwood grows only in Regions Unexplored's Redwoods and Sparse Redwoods, because Oh The Biomes We've Gone's Redwood Thicket is disabled.
+- Twilight Delight's ironwood never generates naturally.
+
+Both mods' pines and mahoganies grow in the world.
+
+### Wood names
+
+Some wood types are added by more than one mod, and all versions are kept. To tell them apart, the `arcanum_mechanica_wood_names` resource pack in `config/paxi/resourcepacks` renames each mod's blocks and items (English only):
+
+| Wood | Mod | Name |
+| --- | --- | --- |
+| Willow | Hexerei | Witch Willow |
+| Willow | Oh The Biomes We've Gone | Bayou Willow |
+| Willow | Regions Unexplored | Weeping Willow |
+| Mangrove | The Twilight Forest | Twilight Mangrove |
+| Palm | Oh The Biomes We've Gone | Beach Palm |
+| Maple | Oh The Biomes We've Gone | Black Maple |
+| Cypress | Oh The Biomes We've Gone | Bald Cypress |
+| Cypress | Regions Unexplored | Pond Cypress |
+| Witch hazel | Oh The Biomes We've Gone | Weeping Hazel |
+
+The items that are crafted from these blocks have also had their names updated.
+
+### Regions Unexplored
+
+`config/regions_unexplored/common.json`:
+
+| Biome | Default `enabled` | Arcanum Mechanica |
+| --- | --- | --- |
+| `baobab_savanna` | `true` | `false` |
+
+Disables the Baobab Savanna because Oh The Biomes We've Gone has its own Baobab Savanna with the same tree. Regions Unexplored's baobab sapling can still be made from Oh The Biomes We've Gone's through the sapling conversions.
+
+### Sophisticated Backpacks
+
+`config/sophisticatedbackpacks-server.toml`:
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `entityBackpackAdditions.chance` | `0.01` | `0.0` |
+
+Disables mobs from spawning with backpacks. These backpacks always have the Jukebox upgrade and suddenly play very loud music.
+
+### Subtle Effects
+
+`config/subtle_effects/items.toml`:
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `itemRarity.particlesDisplayType` | `ON` | `OFF` |
+
+Disables the unconfigured rarity particles that Subtle Effects has on by default.
+
+### Towers of the Wild
+
+The `arcanum_mechanica_totw_spacing` datapack makes towers rarer in every dimension (overworld, Nether,
+End, Aether, Twilight Forest, Everbright, Everdawn, Ratlantis, and planets):
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `spacing` | 45 chunks | 80 chunks |
+| `separation` | 25 chunks | 40 chunks |
