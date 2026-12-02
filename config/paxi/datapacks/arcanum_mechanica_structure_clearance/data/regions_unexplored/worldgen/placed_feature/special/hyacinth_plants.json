@@ -1,0 +1,32 @@
+{
+  "feature": "regions_unexplored:special/hyacinth_plants",
+  "placement": [
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 80
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "lithostitched:in_structure",
+          "search_range": {
+            "horizontal": 8,
+            "vertical": 24
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "feature": "biomeswevegone:jungle_pillar",
+  "placement": [
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 5
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "lithostitched:in_structure",
+          "search_range": {
+            "horizontal": 8,
+            "vertical": 24
+          }
+        }
+      }
+    }
+  ]
+}

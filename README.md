@@ -116,7 +116,7 @@ Library mods that only exist to support other mods are not listed.
 - [**Ping Wheel**](https://www.curseforge.com/projects/734339), [**Chat Heads**](https://www.curseforge.com/projects/407206), [**Emojiful**](https://www.curseforge.com/projects/284324) and [**Essential**](https://www.curseforge.com/projects/546670): multiplayer communication and hosting.
 - [**Pick Up Notifier**](https://www.curseforge.com/projects/351441), [**Controlling**](https://www.curseforge.com/projects/250398), [**YUNG's Menu Tweaks**](https://www.curseforge.com/projects/1015152), [**Fast Item Frames**](https://www.curseforge.com/projects/1210171) and [**Fast Paintings**](https://www.curseforge.com/projects/883287): smaller tweaks.
 - [**No Chat Reports**](https://www.curseforge.com/projects/634062): removes chat reporting.
-- Performance: [**Sodium**](https://www.curseforge.com/projects/394468), [**Lithium**](https://www.curseforge.com/projects/360438), [**ModernFix**](https://www.curseforge.com/projects/790626), [**FerriteCore**](https://www.curseforge.com/projects/429235), [**ImmediatelyFast**](https://www.curseforge.com/projects/686911), [**Entity Culling**](https://www.curseforge.com/projects/448233), [**Dynamic FPS**](https://www.curseforge.com/projects/335493), [**Create Better FPS**](https://www.curseforge.com/projects/1217518), [**Particle Core**](https://www.curseforge.com/projects/985426), [**Clumps**](https://www.curseforge.com/projects/256717) and [**AllTheLeaks**](https://www.curseforge.com/projects/1091339).
+- Performance: [**C2ME**](https://www.curseforge.com/projects/533097) (multithreaded world generation), [**Sodium**](https://www.curseforge.com/projects/394468), [**Lithium**](https://www.curseforge.com/projects/360438), [**ModernFix**](https://www.curseforge.com/projects/790626), [**FerriteCore**](https://www.curseforge.com/projects/429235), [**ImmediatelyFast**](https://www.curseforge.com/projects/686911), [**Entity Culling**](https://www.curseforge.com/projects/448233), [**Dynamic FPS**](https://www.curseforge.com/projects/335493), [**Create Better FPS**](https://www.curseforge.com/projects/1217518), [**Particle Core**](https://www.curseforge.com/projects/985426), [**Clumps**](https://www.curseforge.com/projects/256717) and [**AllTheLeaks**](https://www.curseforge.com/projects/1091339).
 
 ## Configuration changes
 
@@ -280,6 +280,15 @@ Disables the Baobab Savanna because Oh The Biomes We've Gone has its own Baobab 
 | `entityBackpackAdditions.chance` | `0.01` | `0.0` |
 
 Disables mobs from spawning with backpacks. These backpacks always have the Jukebox upgrade and suddenly play very loud music.
+
+### Structure clearance
+
+Worldgen features from mods can generate inside structures. For example, trees grow through village houses, and boulders, ice spikes and spires stand inside them. The `arcanum_mechanica_structure_clearance` datapack prevents this for Oh the Biomes We've Gone, Regions Unexplored, Geophilic, YUNG's Extras, Naturalist and Ars Nouveau/Ars Elemental features:
+
+- **Oh the Biomes We've Gone trees.** Oh The Trees You'll Grow skips a tree when one of its logs would replace a structure block, but only if the tree's `can_logs_place_filter` rejects that block. Oh the Biomes We've Gone sets that filter to `minecraft:true` on 278 of its trees, so the check never skipped any. The datapack sets it to `minecraft:replaceable`, so these trees still grow right up to structures without growing through them.
+- **Everything else on the surface.** 152 surface features that are not known to place blocks only into air get a final placement filter, `not(lithostitched:in_structure)`. That filter skips the feature when a structure piece is within 8 blocks of it horizontally, 16 blocks for large ones such as giant trees and spires, and 24 blocks vertically. This includes rocks, boulders, spikes, spires, basalt columns, fallen trees, Regions Unexplored trees, giant pumpkins, ant hills and YUNG's Extras desert and swamp decorations. Structure layouts are chosen before features generate, so the filter also catches features that generate before structures, such as Oh the Biomes We've Gone's ice spikes. Vanilla features, flowers, grass and other small plants are unchanged.
+
+`tools/generate_structure_clearance.py` builds the datapack from the mod jars. Feature types it doesn't recognize are kept clear of structures by default, so a newly added worldgen mod is covered once the datapack is regenerated. After adding, removing or updating a worldgen mod, run `python3 tools/generate_structure_clearance.py <instance>/mods` and then `packwiz refresh`.
 
 ### Subtle Effects
 

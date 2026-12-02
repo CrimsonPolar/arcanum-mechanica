@@ -225,6 +225,1730 @@ file = "config/paxi/datapacks/arcanum_mechanica_sapling_compat/pack.mcmeta"
 hash = "6a438375967bbc1b1c0ffac06d4d6300f38e91b390d18d35f25f4fbf986cfa35"
 
 [[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/ars_elemental/worldgen/placed_feature/blackstone_rock_placed.json"
+hash = "4fd45dcfce6650d5307c5d2ae5bed5e0857cb9b1e24f76505bc4411a35e62eec"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/ars_elemental/worldgen/placed_feature/quartz_rock_placed.json"
+hash = "663ff6f4f5c4e085f78ae40a68d8ee54b49d010b9bf3ba5213e0df5f5190ac3d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/ars_nouveau/worldgen/placed_feature/placed_lights.json"
+hash = "64291c1019ad61af4fd664fc045d684d9b07adc2191e05e43756c4dd12363f4e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ancient_tree1.json"
+hash = "b7cdeea7ecd26a102a927c55edea12d61b3b4ab7001732f6b54de9b6010cb8bd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ancient_tree2.json"
+hash = "ffd93368b34baf118f811bc1f5f53a042bf0dd8416c5a49025051ad59f656f7c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ancient_tree3.json"
+hash = "854e1694d2099ef8a328f5320f2aa1886575f05cb9bacc1b8338f48f2baecc1e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/araucaria_tree1.json"
+hash = "eae0ec469acf00beed7ce2d2c7d0bec10968745d23621c208c431261591f6ed2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/araucaria_tree2.json"
+hash = "6306ac1f50c8ab591d9cd52ac27fa8535b22a6d9c02f5bc2d8064a70b2ba018e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_shrub1.json"
+hash = "f563e1ab034e2bf18337d2c4d0b2f65db2f5bb50f9330de658bea51c8828359f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_shrub2.json"
+hash = "a3ac896f795799b5a5d141293178107e3fcf619cedc4754fc484360943efe35c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_tree1.json"
+hash = "8e2d564aa51b7230aa120b0d39095db633c726991146da3b9fbb4e1d6562fc17"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_tree2.json"
+hash = "17eb0af3bf6ac482b176ff99af04d7d5969d17a7864f16576414d0d268adf013"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_tree3.json"
+hash = "1f29930b4ee5d39a68eeb863bf480f150db395dd772fd1054c3a452014dff806"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_tree4.json"
+hash = "cc5ad27e3a9c0f9ce3260842303b3f5cae11f31e4fe81c372fd5db6b7dabd90a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/aspen_tree5.json"
+hash = "05a0839bf8625428bd3e6039b468df1e5a8913591b17897137bca0921ea68840"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/baobab_tree1.json"
+hash = "5a1778a5abf7a4f7a5baaa9cb6f1fc9f12017661d5e3a86476af4c5a8b6c3e62"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/baobab_tree2.json"
+hash = "8e8990ff964c588e505b250ca7bf8c81b9dcd3706ceed0b977851d92f38b8357"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/baobab_tree3.json"
+hash = "8c680597545e41c75c38e43de01df53736633f710d04f8815197f7f0650c7de9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/base_spirit_tree1.json"
+hash = "11509d581022cae40371a4c1e669e017b70eb13fe521fcf5f0440fc12c1fc0d8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/base_spirit_tree2.json"
+hash = "ebd185f21e097cb0fddab1cccabd42dddc851140441aea19454760b428bcdffc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/base_spirit_tree3.json"
+hash = "a320bad8ae2fe04d2ec24e51a3db36ea261cff2dae2b6677bd42e7bf7a023788"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/base_spirit_tree4.json"
+hash = "be0291d8057dfa5f1eeed3f2c15bff8753d7878b24e28d2bf3eef4d27c2783bc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/birch_boreal_tree1.json"
+hash = "148545ae003d049eb7cf8b7a591a98266246ef2149a4aca06ddc263233af883e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/birch_tree1.json"
+hash = "81a3b0a9739f5bbd1bd2fdd272949f1dc5de211e63114ac7434d5540ceb3cab4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/birch_tree2.json"
+hash = "53d426b0a93c235ff0eb222ccc31cbc224c35001c06b9e62eaa079f6621c70b9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/birch_tree3.json"
+hash = "dd81eb5e175e7a62101255baebdf1e5d2256f83f4f68b90e441964b8bf16ef02"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/birch_tree4.json"
+hash = "6ba9d82a8d52fa393aaaf204249a2120c8788b3685c3f19b3f2db7ab3647a3ee"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/birch_yellow_boreal_tree1.json"
+hash = "8ecffeae1700f1a07507e04663468e67078ccad54acd390c13cd0d0b92c9e71f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_sapling_tree1.json"
+hash = "17a0f58a4b937fee981f039ba6903fd0224dd0b970d11413cb89ccf1e1ae9a0e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_sapling_tree2.json"
+hash = "1ed9f953c7d2c0b8bdac7bf5eadcc24b824111bc560ff2985254bc38b2209e76"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_sapling_tree3.json"
+hash = "9832bb4870e20392cf54f4dcf38fd4c7df84fef3ed1f84c4c397e49b1567b149"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_tree1.json"
+hash = "b5db417ae2619d33a791969cca06d146accd48941670dd761046050e23e068ba"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_tree2.json"
+hash = "0c2ed166b30819318f998cfc71a901ea28ed0fbbfc477e694f3b165de724d6bb"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_tree3.json"
+hash = "5738760a2094e3eeddeddf0653884e07c5c452495424396590800a7ae075036c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/blue_enchanted_tree4.json"
+hash = "83577a8b496720bf6ac7203b1ecb346e29ff817741e14ee17ff291c8dace9fba"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/bluff_tree1.json"
+hash = "3f4c6a2e01b6f8506e7333b11d8c32a2dca6ca387a5b15eca004f88f63b5b6d0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/bluff_tree2.json"
+hash = "9d0b7e3df191c2352820e0a43f72f54e5fe48d4444112735474dfa4e95d119e8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_birch_tree1.json"
+hash = "c2830d1c1d21a5e4dc9ba81efa6f646166216615a3a9c67c8b2563e111ff839f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_birch_tree2.json"
+hash = "b6ea88c6ca26482e908c3be7fe56595ae264876d3cfd0a899c8f18ecf179f1dc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_birch_tree3.json"
+hash = "9410fcd9518691c76aba5e7c6ced309080e509cf3e2ebb4936b7a4cbb218dd56"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_birch_tree4.json"
+hash = "ccd4b16262baefafbc285215b2392182d4002ffa323734768417f09a2db3907b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_oak_tree1.json"
+hash = "275366f31f62c2b42ae6d11988dc19f57c9350975338ed11b78758f8917b433a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_oak_tree2.json"
+hash = "2939aceb5f069df50fefd0d5bfc5052c60161ada8cdcc9ade3782bb88ae03d7a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_oak_tree3.json"
+hash = "b94e3f067460c0719ed0da3fd260b87c97f734c90f8412d9d27c87136eedd52b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_zelkova_tree1.json"
+hash = "f0aa1548aff8e15121e5b093f865e61de7d8508019d4f380d58570a8464121f3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_zelkova_tree2.json"
+hash = "327d1b72a4fe28d8ec97931555037573d65fdc77808905da9557487be68e1a9d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/brown_zelkova_tree3.json"
+hash = "ed24426bb7035cab23af8425f974a24794d850d823ab2979f2c7937a3d7fb73f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/cika_tree1.json"
+hash = "bfef32a0333be933fe18d936c6ee7cc18f53133e5e7bc1333b21fc18638cfda1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/cika_tree2.json"
+hash = "98921559377ffdb9984d77a64aef085c8921a190c9a82f068f37ade84aa03544"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/cika_tree3.json"
+hash = "cf7c91a323d335f33d1fd4f995a951786391e937084cf6b97618883241b0379f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree1.json"
+hash = "899afb058f2253fba52a038b305c07c99b6bc718c00e5abeba607e30d74efa9b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree2.json"
+hash = "e41a3b7bc816dbe2e62fdd9d195047a812f08bba28c46d8275c1b2ec014f1d12"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree3.json"
+hash = "6dc49b6db89cf47b8182168393e9025ba58eb25235bf7b81dcd767dd564c2a36"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree4.json"
+hash = "0755fcebef5cc8b860ce532f68f48d8c6507f1840cd77569121bc60ad69e93f4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree5.json"
+hash = "c4932eb7be686984edba5df4c2801339bd2285b8cc8ff13db3b282e882447647"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree6.json"
+hash = "2ffeed096aa107681f04da3d26f90d407ddfcf3b4a6fad825282a0c77fe934fa"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree7.json"
+hash = "86f7a51f3ba8ccdcb3805093da5185c3f406c2c7bf7e3d28c73c57108eeee378"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/conifer_tree8.json"
+hash = "07ce5dde4294d8beb5b664e4ecb427f01310269a64c1be1b9c981519ae94b1d0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/cypress_tree1.json"
+hash = "a9381d267537022ecc2e9ae8f3782f9e61a3989c6a90470706fce0ba0131ce0d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/cypress_tree2.json"
+hash = "0459bd54302bdb8c1df3a4a7cb15ee8996c6cbc8475a508790ed94be9526f9b5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/cypress_tree3.json"
+hash = "62ae81101e1103ed1c8ef9a8c6c3c2778344b3b2059505ca2ab41c49ae28a0ba"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/dead_willow_tree1.json"
+hash = "b3a0feb57f8a7194f60d6f35e80d41576ea69a0b5d6b63fe7bf512ffa74d0bde"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ebony_bush1.json"
+hash = "521d36a0d35d9aef549c7d73996ec1d505a223223a453f0ed7228642efab3f4e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ebony_tree1.json"
+hash = "c8632b4c8178d52c1fb6f5291149a857665df52544cfd152327dc9e946666d2c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ebony_tree2.json"
+hash = "624a9c08fdb83160179ea42293835c2639ab695efb59e9057ea9c2aa6fd80f74"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/firecracker_bush1.json"
+hash = "abbc6efdfa645cfb0b3afb4e4f85a43ca5c2f11fdc13cd08fc8b57c3e64858e1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/firecracker_shrub.json"
+hash = "fe66db820696ee090f152ff1bc6f1318da51bb103900ad6f8069f303adcf2ede"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/firecracker_shrub2.json"
+hash = "c4105e40b1b83ae8ad5e678415ca438f6f2d8c609150f56a1cc11cc80e4aada4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/florus_rose_1.json"
+hash = "e76d800c6ba9bc1a527bb2f2df0be5c3945eeda53f1a00db91215d156f8ca2bc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/florus_thorn_1.json"
+hash = "3b0c8880d1230d50487232af91d229b84ba1359ed5218efcd70e1f98a0ca5a2e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/flowering_ironwood_tree1.json"
+hash = "9b409e5a1dd3eaf146359be14f268a9aa77d806780743d324bf352bcb32b0451"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/flowering_ironwood_tree2.json"
+hash = "197b9cb8bc2f535c4fd7849319ca8f9b4b4ef2da00521e0af1472f9c91397f3d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/flowering_ironwood_tree3.json"
+hash = "d8f1df0c07b344c8001f4a5668781602af855663ca278edf5c504f61af484247"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/flowering_ironwood_tree4.json"
+hash = "7be39c91e576902d9e69ae0482803e1c92ef10eb7b3f522321be76cccfa03712"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/forgotten_tree1.json"
+hash = "334bb8016b6dd8f612c617dd47d70f332ba11e18cbd61d1a9db0eec3f2c25bed"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_allium_1.json"
+hash = "00ad30449b3221238bb6bf1e8e06f6300572a24440b376d670af8b062e4544ef"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_allium_2.json"
+hash = "ce3149405cb78a790d3cd5ece45d7cb371136e60a48baac3e65dbd15b5e53643"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_allium_3.json"
+hash = "573e593015cdd58f4dfe45d7bdb3b0e53788fac139eefd9bb20d641ab60edb03"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_pink_allium_1.json"
+hash = "0dea3bb3bed46c866277d0339bd4a6729ceb8d603cd74664224bfb60ee71ab4f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_pink_allium_2.json"
+hash = "b29260b18f4499b2e5336a5db6bfdf5983f439b057b6f9f84c0d27bd5336aa65"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_pink_allium_3.json"
+hash = "7c1fed56804a7a12a8e2bb6b059d248b091c9ca9dbb709f13ca2425706e63a41"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_white_allium_1.json"
+hash = "28f58202d1805bca876d60b014abfa67b7f4913df6a6943b0677440e7ccf1d26"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_white_allium_2.json"
+hash = "9e162cdd1371a98082bcbfbfec2ef852ce8520b1d6cda48246801903358b53be"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/giant_white_allium_3.json"
+hash = "e6a2b1748c17740c5807c847d0e4ada595e6971698b72b09f75be38a3a5ed613"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_sapling_tree1.json"
+hash = "7436048ca3e8129eac517083ddc0c994801dab0dbafadfcb31ff6cc6761ec261"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_sapling_tree2.json"
+hash = "25c3db876f08df57e8e88f0e136d859bd26e16a4b611a48d0101ffad03667387"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_sapling_tree3.json"
+hash = "ebddf3f444b0fa6eebda03d8d8ee239dadca6bcb3909f1de29e40eab7fd3041a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_tree1.json"
+hash = "674899e15d4e25e5b4c25f067da6ddb4a5dbbb4c05a088399b7d37666403a1dd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_tree2.json"
+hash = "2fc7f58fbaa1d05705a4389bab68a4750b6b314293fe8d707cdcd3294499aad1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_tree3.json"
+hash = "e0ce034b31f26059eb7aa9cdfa29ce3844ed55ecd22a50b4b827f5591aacde48"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/green_enchanted_tree4.json"
+hash = "2da8e04701485cfc3104f71542b5981d6dbb5c8f2f1dfc743829d4d013bbdf06"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/holly_tree1.json"
+hash = "2d1c6060a893a4ef0e1b19dc703a879e0768f6fd0cb5b449596be41d60613e64"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/holly_tree2.json"
+hash = "704456ea0e2ce8ce542859ed983d83b751ad182df5ad7a3b867930f7bb1d5190"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/holly_tree3.json"
+hash = "044ec2e541cf0e768895daf98ef051f16a17b39164840b701da3af4770ac86a8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/holly_tree4.json"
+hash = "a68e043af97fceea49edce389aff2057facbea43db052be1dc71d44658f1e753"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/indigo_jacaranda_tree1.json"
+hash = "912cb71c41a450cbf85ad8e7ddf33e44efa075c50a5264332646982ccbdb3d09"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/indigo_jacaranda_tree2.json"
+hash = "ff69f565c7c97be6e0abbcce20dc915c4df46309d1421474121b3c3f51ee2a2f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/indigo_jacaranda_tree3.json"
+hash = "f0fb3488455f0ccc65605dd6905ee62306b476e8e531c404bcb9f342bc9e1248"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/indigo_jacaranda_tree4.json"
+hash = "e5fa643dabe40b77160c7d19b2fa89ca48bfa4d29e87c9a3de2cfc77e34b6849"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ironwood_tree1.json"
+hash = "5d8f68ef7c07f45a55bcf912d055a61ebb7fb96605cac00423ecbd548c3bce0e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ironwood_tree2.json"
+hash = "b4bd36c53909d8c4cf8c5cc1ba9e44b107843240eb2552af3958d69515e6007b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ironwood_tree3.json"
+hash = "a20ece590735ec9d2247873ee6ff9a048796c10613f7961bef2856d62929b7b8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/ironwood_tree4.json"
+hash = "a09ab9e2191d3ce8e51759cce5b3939e17b9840a849bb1d9f8ff6da0e261159b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/jacaranda_tree1.json"
+hash = "6691742e2788eaedb85665af1cc902a8382c903696978b2d6aa875e896075ae0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/jacaranda_tree2.json"
+hash = "f80d95125790a0f4c0b6252112b8c7a53ed1a04250cf9724c29e0e5865c2bfec"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/jacaranda_tree3.json"
+hash = "67e8d93b5bd45d980c796bdeb3d58c1b7e76e6027da977bff8bf804ab734db15"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/jacaranda_tree4.json"
+hash = "9367b7a282ae5f2f534bed340a0c291fa7392eadbe35674b2d2626a6080ab261"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/jungle_bush1.json"
+hash = "20715c9ab86634886e1ade025253d919c0f3a754bd6d2d462697d3dbc0d82dd9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_brown_oak_tree1.json"
+hash = "fe4695c110a509975b0c22a322032c29d02ca835056c79af1b55a119664e4218"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_brown_oak_tree2.json"
+hash = "caa38d53bfbecca8d144884a0d9c95867a63400e961bd310a7613022a4ba5ee3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_brown_oak_tree3.json"
+hash = "8f3dfe768560c99e2ec9942ee73ba9cbb495cdcb84c8e465d2bc6ec247dbda23"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_oak_tree1.json"
+hash = "156659f1e08fdb9b5080a70708d54887f028a6c15e5f7a722a398b85e16f437a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_oak_tree2.json"
+hash = "bf4959a544b09b83dfcf0b3063368058296dedb271fc1a3bab9668a03a2a9fd4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_oak_tree3.json"
+hash = "280a5d9934fa4d5222e36bdf5d2bac7ce60ffda3d9acb6d8c0b733495d622a36"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_orange_oak_tree1.json"
+hash = "9cd72b4b092946f70f084c294845fa4c1ae8d7ec3a61eed25e3e1ab6b4d35955"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_orange_oak_tree2.json"
+hash = "5dbc08edfa410b9cea784dd915b6e062ae8977f018c2d6542428fd1305e6948a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_orange_oak_tree3.json"
+hash = "5dbc08edfa410b9cea784dd915b6e062ae8977f018c2d6542428fd1305e6948a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_pine_tree1.json"
+hash = "0754737106f5cbf3e4e9953449075bb08865b63f9f034ba2bda6e854164579c1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_pine_tree2.json"
+hash = "615fc922f0e4554e9e151aabe757cf960b3b3b4725e184c98c9ac7bf893c54af"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_red_oak_tree1.json"
+hash = "e17df41d967eeb0df90be4af671bb88d0d67307f242009b9fb80746ed577ed53"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_red_oak_tree2.json"
+hash = "d0407c6bf4907f0b92fc24815d8559c33890716f7e874c68070ba6acbf602664"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/large_red_oak_tree3.json"
+hash = "8c381052bd17ef88c5e69d70110bf8aac1605465ef302477d472dd370a3e36b4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/mahogany_tree1.json"
+hash = "3758422002e95d8b3c8c1ed56d3d6f9e56f0f4bdb5ad1a85193cd315ad12d4c3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/mahogany_tree2.json"
+hash = "fc6f68a2fa76f92ff0db30d7a04e34404def3f90355e112e853f41046cf22001"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/mahogany_tree3.json"
+hash = "84486b88f4a9e2ad3cd46e154bbecf9c815a53d5daeafbfbbfbf72c503bc7c66"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/mahogany_tree4.json"
+hash = "55b83cba7f94da6272d5321d48b8c31749f3974ebfaa6c1e8c383f3f04db3c29"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/maple_tree1.json"
+hash = "52f6330814813cb37930e29d37bab34c557c6d0a17fefd19397a8741f22f7a88"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/maple_tree2.json"
+hash = "d9fef048ba79c0840c8a0b5acf392f0fc9d019de6d14864556be55b53d8605de"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/maple_tree3.json"
+hash = "dca968869cf1c0fc16388196626ce19e90933f94eb087964cdddbd671b0e5215"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/maple_tree4.json"
+hash = "667f01f364d58fa2c651ffb911f024d213b94b19478e0fa1a771b11466756ee4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/maple_tree5.json"
+hash = "5155e83186ad252a250e5c23b0be00930aaf3fa4b85ba3c73bdee66e469cb42a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/meadow_shrub1.json"
+hash = "b0c9848bf11a7c207aaf166b39a6edf484c0f6d77d55741ebf235b453c104684"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/meadow_shrub2.json"
+hash = "dd249ef01d394d4f3748f67c932d793dde77240b6bd756fb786a5c909dac15d2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/meadow_tree1.json"
+hash = "79101529f3e01a92816e1e8a74ad15b85edcd050e723c5baebb791e5927b95ff"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/meadow_tree2.json"
+hash = "38554caee6200748411d49804c5e32dbca5899706dd410e87fadfbcb70e64cdd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/meadow_tree3.json"
+hash = "0acc0942f66bda5559e7c48cae4121825aad598011a4b6b7a2d3c80005c403bf"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/oak_bush1.json"
+hash = "9e08f2905e69ed65b6075c2149358f3b967cc785408d246dd5595d77ebeeb615"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/oak_tree1.json"
+hash = "fb6976f123d6e9a10ebe103b7310d8713349c3670b123127348bba010db7e7ac"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/oak_tree2.json"
+hash = "e2b0c850c2f15972eed1555cc79e189b90ff95c95dae2c96b83e2c66b5d62ecc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/oak_tree3.json"
+hash = "dbf4020df1c790944baf22d335f16b25d7553e52d31f0a871ba68658a47c97d6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_birch_tree1.json"
+hash = "0c9079e4eb142d8b7408817f1ad89c25ec29904758180d3e261ef6aaa8c9fa03"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_birch_tree2.json"
+hash = "baa3921b29e3abac731f33e3893515b971dbf7ba959760297aa6e41f466e453f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_birch_tree3.json"
+hash = "8b8525d4de6e7230edb2510dc9731ea3e3414623bd5a3a03ecb9aaf55708e9a1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_birch_tree4.json"
+hash = "e0e145f968d631c6b4e64b4be9efb7b3c40ed7435f3fe4fbce15bdeb3e7733db"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_oak_tree1.json"
+hash = "3be9256400122b32f9b25cdeff6fd6f69cc3891c99b52b259bbd97d8bb2e8e65"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_oak_tree2.json"
+hash = "59eb2db5c458984e5237d99a7cce1fc7ea06ee4a0c29aa7b39a6e7dd0dc0092a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orange_oak_tree3.json"
+hash = "838f2c91dd08ee6f8aef8b669ceb6e11d9e50e83173f03b5572eebf7bdf4e9e6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orchard_tree1.json"
+hash = "ea5786d9e8b580890e753eecede3e31026d975de04e99944eb5537b0e851d32d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orchard_tree2.json"
+hash = "639b671c73e8e26d533c7b442a11e2e82e626565067f4897962ef7253acde273"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orchard_tree3.json"
+hash = "80fad8fb3dd65538a19c46d972e459e940a6525b7ad4eff9b4fad930da9ca33b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orchard_tree4.json"
+hash = "40cda7e512a2838af75b4646ce0f348b50988fed751af57e44e08529b0fd350c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/orchard_tree5.json"
+hash = "d438a9efdcd50cf3cdfc7dba14854704852c758129ee7e66e634942702574634"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/palm_tree1.json"
+hash = "e65bf144f4dc33921526cde5f39aea0d51fd82540cee3b0625df2423d9a760ee"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/palm_tree2.json"
+hash = "9657ede9fbf31347d56f55e167f36e5f23e89fde33f45027cc8d26558102c646"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/palm_tree3.json"
+hash = "b2f1f744a95ea7ff59e5c41451998e120a3ca64d7d32b0315e0393d37d915641"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/palm_tree4.json"
+hash = "5a559f62fa75056eba5a37133e17475003888aa32bbcf4c130410798a64cc21a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/palo_verde_tree1.json"
+hash = "18fce600e696f3641d822e9af6072ecac9bcb9d4699813c4ca4bc0bbdb21ce77"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/palo_verde_tree2.json"
+hash = "4cce580fda7dc14c43b8f31d62eba46fa77b827bc1341d0f85cd91f2ae11e0c4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/pine_tree1.json"
+hash = "a7c14adab31c5c39c787afd83a0a03f21b09a88c9f3dc9366bac7323af85b83c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/pine_tree2.json"
+hash = "277b71e8092c30669571e28f6c5aec5c62345149a7be0c44ad64f062c3d9f494"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/prairie_shrub1.json"
+hash = "35893978147f78864cb9cc7cfa2d7422501c8d476b091c8f765f6615e9936d6e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/prairie_shrub2.json"
+hash = "0eb5d6a4f594a35b98a147401ba148fe6362e726b68f7a0d4b0bd3429ee7f715"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/rainbow_eucalyptus_large_tree1.json"
+hash = "42cb77e0dc2c5cb1aeae781871c80eab2c7aab0a8c542c660272fe15c213dd66"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/rainbow_eucalyptus_tree1.json"
+hash = "1e46500e4867824910bc1eff1a3cd05f8e68cc436c12d6ac929178f4e1b44a04"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_birch_tree1.json"
+hash = "4b95ba0f8e02b02c9040d3942aafab4572c49f86fc25b61594f7094b2a97638c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_birch_tree2.json"
+hash = "2b91cadcd0427af074f194ab60fef6d1f298dd42d5960aede2ecf1ec5130a55c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_birch_tree3.json"
+hash = "7e9f793ac796eaaad644df7ec7f5b0d98397748a370fac41a9f6effca9ff26b4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_birch_tree4.json"
+hash = "c895d0cc0e13d7d25480671a3c7a31526710a867421fcb14b6cc5d1063d679bf"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_maple_tree1.json"
+hash = "187e2532b1a5299f3c1c182bd8ccaf0d25b71bd999aabbe13d1b86c597dc1d3c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_maple_tree2.json"
+hash = "004b924e421460ceddd444c55f84cba5470dfa348bdba21b5320454232e091b0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_maple_tree3.json"
+hash = "c28c8783ee707baa52cb88305f0f75cefb926df6b9afccff20f05e4e26eecb49"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_maple_tree4.json"
+hash = "63a59523fa2a109b4336d6e42ebd038ee92d7bb4a2bd6a5052a3df0bb089e542"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_maple_tree5.json"
+hash = "a596c96519d9186316ba9e3fe09d96f133a4fc2687831fe17d57ee15ed752275"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_oak_tree1.json"
+hash = "f05b46356d3b9ed70f5daa96670c8c0db9028df8d641d51951936a76fa3b4f64"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_oak_tree2.json"
+hash = "451da3e921f154216d12a7fe4ba8021904bdde6f46178b21834344fff8be368e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/red_oak_tree3.json"
+hash = "2bb2444daa8ec00e7374487e48fbcbe2714054e9e1e2f47ad360536540835191"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/redwood_tree1.json"
+hash = "e2ec5868729a1175f397645099b4ef04f836373a6779eedbd8006e593c4879ac"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/redwood_tree2.json"
+hash = "3a789300da70eca88bdaefa3ff4752272cd0dace7ce79166f03caa217db0fdd6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/redwood_tree3.json"
+hash = "5e981cb868eea7cd95c6aa9a6ca7a1bb826949e18b02168e8b63a603f148d8b1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/silver_maple_tree1.json"
+hash = "8b1cd0e82c16cf1ce35c51129806aa4d340c190a06d40dad358a6feaab451615"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/silver_maple_tree2.json"
+hash = "a8a65d55e8331b7beea441f13b7928a7d398936e9931bc8f95cd08f7b7d45f61"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/silver_maple_tree3.json"
+hash = "0f034ec9aeafdc03841e1be83eee7566f947586114fdf567946b6796ff781028"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/silver_maple_tree4.json"
+hash = "91da5be125092978166bfa8c0892ad691e5dce964318a6f038073031109e2ba9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/silver_maple_tree5.json"
+hash = "1183cc6b670438bf33f9789e448828aa165c4f592cdf7a8699b724c75ddb22a5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/skyris_tree1.json"
+hash = "ffb497448e35f856938eb3a3ff6a908ab8f646ec09578a9006e7319032a02ab8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/skyris_tree2.json"
+hash = "bba88c2935f7579de4571f8426b61c281599a19c755e72993dda95ae5fde7ad5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/skyris_tree3.json"
+hash = "56c78f83bffd4fca0affce3569eaf54e9e284f77aada8d3b01b7b26590ae237e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/skyris_tree4.json"
+hash = "203e8f41bb699a90308e653ffdf03898730ed2dec2c3c99b7eee1440265b4b92"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/skyris_tree5.json"
+hash = "195300eae166517ca4d559c5f0e2976e3887ce14bfa6c4a49808610aa63b1714"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/skyris_tree6.json"
+hash = "b33ae0bcb47205160e45cf3d790739a8dfba53cd9c3fe5c1cf17f5f43e58e9ef"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spirit_tree1.json"
+hash = "4849e47320638f33b4124971862bdf0c607432e6758c09f13bb66f22d292b9b5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spirit_tree2.json"
+hash = "31962ee759c27bb1853aa10e6b03457d8314f5cc2443061ab4b1ae90d7787029"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spirit_tree3.json"
+hash = "095b7b79c0404129248f67eafdc918639dd0e6ecaff6176af8d2dae2180d4661"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spirit_tree4.json"
+hash = "e1eeddf2bf4462691f367db312e69c9d0fad5733eb982fdbb8adb13fb269b1a5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree1.json"
+hash = "b8b82535e1f7ce755f363b580543bab013aca0c4da8494a16e558a116901abaa"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree2.json"
+hash = "6f72814933263f8eaac09a2e1e7bdcdb08ebe0c14af181e07c8921b0e1698520"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree3.json"
+hash = "1d36debd58a1f4705293bc2a843b98c5ef419b4079b3c392c5a1dba56e2cb719"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree4.json"
+hash = "70116b077f285dee2ab98df1a1558c11001b0a3d543b5e2c1c23bbcc3d1dcfd8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree_large1.json"
+hash = "72d520a33a92033dc6d2121011c6795d3f00b926b9f76d3306e50007ca4688f1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree_medium1.json"
+hash = "9b104bb87b2f00fd6d27f66b5694581e38dbdb0c18159e99d6ee75ffdb14d2d8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree_medium2.json"
+hash = "5809b16b79285dbcf3e530079dde24ff5ba357e0b1196b5ddcb613bb94dc35d1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree_medium3.json"
+hash = "d6737d92fe903702978c822e3e2431d1c3dfee144fd47ce6a898081de7277ccb"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_blue_tree_medium4.json"
+hash = "435ee6048bddcfbf8c39a6f13c2c418517a93a057a47f5a0820c2d3c062c858f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree1.json"
+hash = "3291e66a87306ca67f14d35c66af9ae6c3f8aceae2686db977d12a6e41898d38"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree2.json"
+hash = "011d18a6e90379772ac17fe71088828223671c498a251f20a2f060a215291097"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree3.json"
+hash = "3d3b945cac6b8fe7862b72114fefa120ed7c7dfce7cd6ccd53bef9339cf5b5ac"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree4.json"
+hash = "e4e939abd3cfa5fe90f13cca9a4fc62658fb11ed92b9019d5140380eafc12884"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree_large1.json"
+hash = "2a4163439b80e0b8c522d8a8e3cafb839be902914192d5f0014277fd6cdaaab2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree_medium1.json"
+hash = "455ec17b8af0c90f0a89f1ed948870c3a993486731ba403b78c947e77af7bb42"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree_medium2.json"
+hash = "1309737af6657e3556c61860a187112464ff2898ca4ec3cb800d5f0442387298"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree_medium3.json"
+hash = "c39b0a81c32babf6d57b28a873cb19c5621d2e1645fcc25d04db553e678ba5ce"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_orange_tree_medium4.json"
+hash = "183d4111836c96d13974b104076f366c03e1d10457b6054828a4d7ae6135e321"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree1.json"
+hash = "01e9f60f305b09dee69870a9dd5aa8594aa745c08492954077863e713fb01e9a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree2.json"
+hash = "0d505b1c1ba3c89d0db9b0fc045bf3bf014df8eba35e41c32aab92cede94cfc5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree3.json"
+hash = "b156bf6bf073d106155b10180531b691a1408b7a7ef2795a3e153204b13807cc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree4.json"
+hash = "fbd32bb2ee3ad53412aaf56d2f8f12f0a266d6fb24a620056fda79a0ebf7466d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree_large1.json"
+hash = "4f30ef18b7a1579cb5aa69c7eaa8911f13b93af8ebc7ccc911cd51f2566d87ef"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree_medium1.json"
+hash = "74df1dcc1c1ac3b32c17341fefeeda107a738dbc68f85cdf8601b2363cf5fb1a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree_medium2.json"
+hash = "61823f3bb7de77777df90070139779712aedab5a9b2dd04c21b678dfdd5ee79e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree_medium3.json"
+hash = "18f90c5eb4b7dd32acbf4de406e6d39f1f1658c4b5172c9f9b42aa78cb360098"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_red_tree_medium4.json"
+hash = "6f8d801a3401a158c5e89df5453b6934dccbcd07447e68bbbb50944b4f18ed9c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree1.json"
+hash = "398e69a08715715c84873d79268aa63d85b6f4165993a6b656d85147d1b731f8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree2.json"
+hash = "af41e2aeb8a50854c5286df850af67430738ec6e790b1902113b1bbab82f3b46"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree3.json"
+hash = "2f2f64166faa7fcbcc1548fe0767d10c11bd1e9703ef0a83615c51f5cdc3f355"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree4.json"
+hash = "180b56a3c33bb460cf618bb07882c504783dd995b59ddb182abb1883c46e112c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree_large1.json"
+hash = "912e34ad8c882b2b838a9c717370da027d183e27f20d92407d38fd18c9c1cab2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree_medium1.json"
+hash = "d49e47836bc533755667c4dd5e9cd2fbbccfef44e53633734f214e351739cfa2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree_medium2.json"
+hash = "ac00f1e6a51009833c16bd743767aabe5933590714a3eba12d50429f0b5d4b3d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree_medium3.json"
+hash = "913f7d0a532f633f564ba961551b7e8d700c740741e6b6e6bc33f923c856b01a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_tree_medium4.json"
+hash = "247fccffe63f3c4c71f855b3a745f6085a7290bac6e4b7f48ceae34bd91b2657"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree1.json"
+hash = "6424e71b795f5932c1d3e3ff42549e22ebb3c3c94ee2b7e879464dfd65eed467"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree2.json"
+hash = "8aec33882f5333ee90490658141f9bd1608d0aadf0ae86865511e4900a52c35f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree3.json"
+hash = "ab76f8b6d4c765a6fff88b85b9f87edea780f5452085e012f6edf4567ed8349b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree4.json"
+hash = "4be894e94e637a451ed31cc952898ff247235b6a9d9c577c28babdfa5fbe7b22"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree_large1.json"
+hash = "8248da6268f1ea246d276bb0385411ace3b463cb6b9ba1cae181681223321bca"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree_medium1.json"
+hash = "bfc34a9ab46cdb618fba024e7e487ee8144ffa4cb5853ccadd2d5f5456dec742"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree_medium2.json"
+hash = "6c50f473e3fcf3ede9c8326a94596e576a8997e4ed8a273b80d7c2b933dbe1bd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree_medium3.json"
+hash = "5bbefa69cd2ae1f7737d9cdd095500bb67fc1a9e628ad0cff93122de9bac0e35"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/spruce_yellow_tree_medium4.json"
+hash = "bcecc3d37e6bde9be815fc77c6d7d4f7b7fa491dadd9253aa8eed669de1f2ba8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/tropical_shrub1.json"
+hash = "9804bf3a87d4399e951674de245e1d72e0693baabf7ccf75cf48333157ee8bb1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_mangrove_tree1.json"
+hash = "f41cd2b3772d5e622544b7709655275cac29775ff34332be30bb2f9c7b6e4d06"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_mangrove_tree2.json"
+hash = "b9beb289e491a412c47bb37348b2455c866a8ecddf7173423ccc9a633cf82b8d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_mangrove_tree3.json"
+hash = "4a0094c8465bbd739aa441395f1721eeefaf265fffe9f73de675e685ea06aa87"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_mangrove_tree4.json"
+hash = "3d560803b40d180f5c76bcd721780be1dc15532db73b1cdf73fc04af25bdd25f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_mangrove_tree5.json"
+hash = "b40c6d2d8f43ce8d26ad4e7d0c2b50e4b9ba9e324b27a17b92a8580c580d3df8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree1.json"
+hash = "d35dfa7d24b7321b2e7189a471b934965f90685ea4d6241d02e8b9f4692e60eb"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree2.json"
+hash = "24cbcd4838834834c7bc3c1441c562e4b6f84f50ddd11d24b9369834a4a07b46"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree3.json"
+hash = "4efcea70dab8b52ab7eb5989e49127840877c7d134e29d2c780503c2ea298dee"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree4.json"
+hash = "952aeae68409755eb8ee388244af0f149bb2f2c97a3da2789569e2eacec3a098"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree5.json"
+hash = "914ddbe4138c36e18db6361295d3f01d1782fb438b128c3ee4d289c4592b3078"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree6.json"
+hash = "dadc73b1a4aff4c64f3d55f20377e4baa75bb16a08913bc945a21bc4922d4fe6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/white_sakura_tree7.json"
+hash = "f6fc484e6ed897dbadb0698a8b245806f2ac09c6f411fa9832bfc3097cc00ab3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/willow_tree1.json"
+hash = "a21f0382c6d141c1f85428acb591e6696ebe162c1872502af917a579a4b9e419"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/willow_tree2.json"
+hash = "e3f40f8b5af0fe0982ba0f09f3ecd60979aab4b5bbbcfb8bc8b200eed1925092"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/willow_tree3.json"
+hash = "3d8f0c1200d0fe4a42c7c6f134a921537a05e12e1aa20e430915da5995de4542"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/willow_tree4.json"
+hash = "1dcd3464a9a4a730037ff071c38c75e71a5224f8fb79b8b289a760c2fb13979c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/witch_hazel1.json"
+hash = "3197e1889dc15149d919e5e4fa468a1107597ec5a3d125df20d7ebb8b961f415"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/witch_hazel2.json"
+hash = "cfa2888d0adf74a9f7c00475d7b4ca32123a56453f6c53b7141b23fef8dd8d5b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/witch_hazel3.json"
+hash = "5a2e0b2a178bb9cfcb8685bce3019e3309b0658febac3d4c416791f3098ab08b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/witch_hazel4.json"
+hash = "2d78d197469398cc64efdbbe37041d64cbcbd4a701d29b20971640bcb36d2519"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/witch_hazel5.json"
+hash = "0bb825f047316cf4ba8d4793a7e65c3840c40c22b990deb47b207812d36a6384"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/woodlands_stump1.json"
+hash = "d1fa5f524b9ab52104a3d0b94558d45f1adb6e47864f646170a6d5301fdc6a33"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/woodlands_tree1.json"
+hash = "6ecc431ebe01037b4e9b9818bb20937aea411591985174ba14f89dd62bdd8eae"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/woodlands_tree_large1.json"
+hash = "46879caa0c9c17e7bd132359d0d6a0c25be2ec86b6494c6c3d9b88ad2ae04f28"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/woodlands_tree_large2.json"
+hash = "81897b8789e0c0fb84e13c2119604239bf2cacbdb7fcac56f85fe177c0f7c67a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_birch_tree1.json"
+hash = "531af33351e455182ccce6d62106070e1b35ccdea61d549032843163fae5f9d2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_birch_tree2.json"
+hash = "14182646cb335a5bdf215c2eaa25583fc5c27b02799c702e44e33beb13cf4b3c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_birch_tree3.json"
+hash = "0f79d08f35533f075b49479d7dc2bb23d119d65b0d22e92018a57b7064e160e4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_birch_tree4.json"
+hash = "6e719f1e52cc45c82582d2324d25e50499283adb916d916f85a99ff5fb4e03e8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree1.json"
+hash = "b207ee27b924da922e64f02cc451e963c2b7314680716560eef135f6d27a3cd5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree2.json"
+hash = "a51823281949e45a9f434dbda729fb1a57e6a7485f4821a6de8c3ec29e5af3b8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree3.json"
+hash = "ed62a0d570db116796a8b60b91531de01c861a1a63b6c0d886a2a7e10d5825cf"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree4.json"
+hash = "576dd78f4cb9130f43f7870b27c2f7241ac4a12979e3228dfa0c5bbd35748a7d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree5.json"
+hash = "4bf6b2866719335e760f1939dc5c75092e076e7c63fb888bb0be43da7cd43e37"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree6.json"
+hash = "8dc4349c93e83a172eae6816b0300626be610670aec49db00ff79780fe24ba6a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yellow_sakura_tree7.json"
+hash = "6f01a192d538d20605a334115c54072d1dd3fd6962f582cb1ca70709930ec1be"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yucca_tree1.json"
+hash = "e426d45f3f213640ec07f6d6e085a430560d5ef381d5482d0bae81b219b01045"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/yucca_tree2.json"
+hash = "555df4f50472312296dcdf50cb644c914b12f53efaf01aefe0619a8a674ccd6c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/zelkova_tree1.json"
+hash = "1473aba060ec82892b6a8d6aca46662747a6be7966a38a44237ee262819effae"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/zelkova_tree2.json"
+hash = "3799052096802a8621345f3b262d8626c78a380b5add25b2fec4e9e483a7a904"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/configured_feature/zelkova_tree3.json"
+hash = "ddd15b658debf2692f25e46afdb059d499e5e2b582ebf7bce487a5df8038dca7"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/basalt_delta.json"
+hash = "d3f36c63b92fc6c6d32894caa03755c9fc0a985268eb6b76f0b1a4f6a5fb61f9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/borealis_ice_sharpened_spike.json"
+hash = "bfb465e2b2f8059c3552dd66d9190ef7c108d1790ad961043b753c163fd84505"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/dripstone_rounded_rock.json"
+hash = "95bd34d8cb66bf2188bb7dd225a633413803dd9ff8834b623f561576829e2226"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/jungle_pillar.json"
+hash = "ac5a584d5d3e6ee8ad656c6d1d2f1884b237a60440dd21b914ddd915fcc5802c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/large_basalt_column.json"
+hash = "96d929fb7583a8a1dcadc49f157e346331c8e2c1ee2f95a16899b0353bdc3c96"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/large_pumpkin.json"
+hash = "53edd1780ea2826752654bd2d4450a6234f8984935a74b3dc0f5c576e25d1080"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/lush_rounded_rock.json"
+hash = "fb65a66b4a88aafb17e51cefdcdaa89f3839d351884b412cab2c843d7236ea96"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/medium_pumpkin.json"
+hash = "2d2ecc1bcd4754444eb1912416104369ded97cbf0f7ed02f3835b40bd4a6dbe7"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/mossy_stone_boulder.json"
+hash = "7b79640de69537303d0f57827061218ec43b089eaaa13cbd7543c22545b366ff"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/orange_terracotta_boulder.json"
+hash = "466822f76a5dbcf42a1aa6dd83ab419370ee1a4f182bc2abf89c3560a544a970"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/rocky_stone_boulder.json"
+hash = "e88f8b4fb4ee2a925fe2b3dba8b83a456a6cb3277e7c8d77b0e5b7c987f38f52"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/small_basalt_column.json"
+hash = "876053070a60ac335de23b0a8b5702889e00de6ebb48f25b438855792b7e2e2a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/stone_boulder.json"
+hash = "df961beb7ad44ca35ad947741c28ca1d9f8d48e309a504e78bc7e5df16f99270"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/swamp_grass_block_delta.json"
+hash = "78c08e0d92cd417b525abdf0785aeae8f4840fc60f6b8339444183a4575ddff2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/biomeswevegone/worldgen/placed_feature/windswept_boulder.json"
+hash = "f3e6bc970e4cda883d43146847fe9fdde482e146f8fe78526a63e3e53cca9ae5"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/cherry_grove/rocks.json"
+hash = "c5811b606607b232e46f223c2069fe83f2552c074b0365384a65fcbb1b2bc690"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/desert/lava_lakes.json"
+hash = "58eac65ce45e3214012b537e507f28dc0d62f9fa7caaa64efc6b693e97cb27b9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/forest/rocks.json"
+hash = "aeee9847c92ead128146b1d3ff00bffe4876b08f6fb39ad7c2d0b6848e457f21"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/jungle/rocks.json"
+hash = "30751c80c7b62682eca5168af6ed99e84970af168dba7cd9456e74cd227ccee8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/plains/rocks.json"
+hash = "95dae195fd988f440fea1875eb3e8a4bc16ad7111eb0d421a72ce63bb5a08373"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/stony_shore/puddles.json"
+hash = "1bc479b2af1aa4d31a4004614379ed3bfa0a6e5e22d427530e8b1e350b00093b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/taiga/old_growth/rocks.json"
+hash = "3fad519d7102618c84f473e6e28cf0b907420f4705b73db8726a363d7f1c8ace"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/taiga/rocks.json"
+hash = "74548317c378b2062ba3d5fae887873a49eabb9cd373f3c6c8326bb3108a42df"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/geophilic/worldgen/placed_feature/windswept/rocks.json"
+hash = "74548317c378b2062ba3d5fae887873a49eabb9cd373f3c6c8326bb3108a42df"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/naturalist/worldgen/placed_feature/ant_hill_big.json"
+hash = "a66f334440aeaeadd7593bdd0903299d8173ab09d34b94ebb8c3c08688ad9e0f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/naturalist/worldgen/placed_feature/ant_hill_small.json"
+hash = "d60ccd526c9edcf8606d0e5b1fd3c9da40a6af342ff06df08592d67029d0fcc3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/rock/group/highland_fields.json"
+hash = "e2b397fc166f56acc87af7cff1e3ae4ac2ad97fb88b47c36e6029e061e72484f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/rock/group/icy_heights.json"
+hash = "08cd18267e81f04b054d22339bfc31d98a512a314bedeed37dbfcba42a515624"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/rock/group/tundra.json"
+hash = "824b3fe0955c7ef06b23e0e41a50448ad09fb52add94522949f1d214b12b3dd2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/rock/group/windswept_maple_forest.json"
+hash = "d158fb6a9a8a837b365395724f17590ce38e1aed20b42edcce250d35265c9293"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/giant_lily.json"
+hash = "0abcd753fdafc2811dbab522909e693ea69dcb9da5c3329d2077c84183cdd7ef"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/hyacinth_plants.json"
+hash = "3f9580476d8f1fe47bba77a87f415ee3cf429ff14d356b198810576d39db20a8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/hyacinth_rocks.json"
+hash = "7a8279e7dbd4050472b70b273a4091dc7084d994eee130c7d5e5ef4875cd45a4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/icicle_up.json"
+hash = "bf7799ac0ac0395707831d620ac04bd92e84f6521af867076aa28cdd570713dd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/marsh.json"
+hash = "3a8f43f91a2479fdcce11cfaa4038277979dc61d8849d8f170194a3d4e5703e6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/rocky_reef_rocks.json"
+hash = "10360b97875bf290097dd2b56249559bf54d4b44413aa04dc5ab4830df7b768b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/tall_hyacinth_stock.json"
+hash = "fdae836490602bf8fb2375b15b88a34328236d5232542b3ed09e08f8b67b6968"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/special/water_edge.json"
+hash = "b069d8a5655fdb677f6751e145a5ebdcd183842da2070d19c3da122566a55b33"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/larch.json"
+hash = "17ef5d27c9ecd523589aa2388000834e9e89e981baff528231aa4fafe35c8d16"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/maple.json"
+hash = "9ce58114fb63c35fb4bd8fc4dc4d7712eebc9c498da9d0c9e4e381f27e8d9f1e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/oak_dense.json"
+hash = "73f7a563cce1059c34a7ffa5734cd9fa04dc18113bb933afea7ab7424787f0fd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/oak_sparse.json"
+hash = "d259f18b4cafa9b7556403d9f103d84a202ec99da6f3895d72c528a8927ee180"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/pine.json"
+hash = "1b56bd8bdd51669f2b155c0e42e9e545589428e036e5c78a236007d5202a663c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/pine_on_dirt.json"
+hash = "cf5f287ac3705962a0ff8309f0ba0e8c4b12da5abfadbb1fc65bf28e3268fc19"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/pine_on_snow.json"
+hash = "060fec673c514cd73fe89ca6521390e219d2f204b6e1eb193a3e8ed4b5d3542b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/fallen/silver_birch.json"
+hash = "94425949f766c9cf6f72ced1aa684e90cbe0929f00d8c192a034cbc3daf214f1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/ashen_woodland.json"
+hash = "a497625873144baccc6202f9367b42c38c2c334c342aed9621f272394b8307b0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/autumnal_maple_forest.json"
+hash = "556ff8e981f2df8eade3dbc09d439e3dc0b9189f651ce37152703e871faecf64"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/bamboo_forest_primary.json"
+hash = "613d614906aedb8a64b0b23d58f5363293c56903e34853669732cc49f2d4a270"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/baobab_savanna.json"
+hash = "471920971a77138314939c63447b3024aa1b89979856728f616e68a5b9b19ce6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/bayou.json"
+hash = "f6e8bcb88650480950fc8bf66ad708e27b6ea3616fad83dc463592f6e1463241"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/blackwood_taiga_primary.json"
+hash = "7698ca199a7c26103941d274f7dbdb9a0fc664a3320a0cc36898544fe0ada8d9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/boreal_taiga.json"
+hash = "35ba99ab6cd3bc38c85d070e64a76eab322fcebce9a11cde41b57e9858de0eb2"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/cold_boreal_taiga.json"
+hash = "cda5e9a5d249bd8c97377f13f7532a9c96fa9396a440ecca958d21a1de7d04e9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/dry_bushland.json"
+hash = "94fc69dc7527facc25d892e339a68cfeb0516cc67bee8cc6b69e6df8fe96f9ae"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/eucalyptus_forest.json"
+hash = "f662f0c8325b097f57de7a639c1afce577ac6e06deb60a7e95c1a781944c0b5b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/fen.json"
+hash = "d53fd5d55bba1e4b8c9dbff684f3f474dc081240af9cd54b5f9a3849c1118cf9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/frozen_pine_taiga.json"
+hash = "c5dea76b933f91b4fd5f5bf7b946cd2c5dd51299dcf154e180c2f3501b6aedca"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/fungal_fen.json"
+hash = "4b8362940a23b865a44a2829d1a94ffd565f297ed64485ed854ee509fa032878"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/grassy_beach.json"
+hash = "f4c8def896486e3d170c6484e85b1461b887d5a3c6e0dc45b8fdf959a969c1c4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/icy_heights.json"
+hash = "fa99ac61e7ac6f9dfa8368d54990e1771260c48d242d2a2d7c4fd8e01e33d450"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/joshua_desert.json"
+hash = "ad77670ac424717e190c71a286bc076b600ef270da9c6efb8f14d65ed4f2bb32"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/magnolia_woodland.json"
+hash = "6f7a8054e0f79e158686acd6d1e86f8b7858f6c85073ceb5b88b788b7465d6f9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/marsh.json"
+hash = "b1e47e9c93eebe294aaf1f3ff71e3fc85776348e29fc8f4982e5f163a5a82b22"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/old_growth_bayou.json"
+hash = "760a0ca0bf96275e4a20bcefd7229c50691e5189a69614a9eb8fa3aa774adc6d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/old_growth_boreal_taiga.json"
+hash = "94b6f7106b9538492d3875440875a92a9bd79119ee5a7b1aba4b91011aefa727"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/old_growth_forest.json"
+hash = "c64abb3dfb226e13d8e4295ac8948a7b1d242d08f2904bfce891c8cb5aa747bc"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/old_growth_golden_boreal_taiga.json"
+hash = "e95ce28b9a99b80cf582afb7085b01f67926f4d4947baac73df98ffb85a9af29"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/pine_slopes.json"
+hash = "2290d72803bed8f6e3bc6c6f8649acc35de950a78876ed639fca0a724566fce7"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/pine_taiga_secondary.json"
+hash = "e367f1c38c400fec5349a7f8a1fa3c2172125361cba45b62d3868303027dd7ed"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/poppy_fields.json"
+hash = "98e627aa857491091c5f95e872831ed93aeba897116ade01edf39cd42aeafe66"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/rainforest.json"
+hash = "b872d8b40cd708daaedffb6deb1ae600c4550b51d36daed24d8c3d23f5f3f632"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/rocky_reef.json"
+hash = "2e6b769f7cc7dc7b9d2bb5470762976091c1a725e021466c7ce5eff6d33a740d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/saguaro_desert.json"
+hash = "6c35655a98a6aff1c3addc07d9ae0da3ff654aec50337ce5122b587ee1797b41"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/shrubland.json"
+hash = "14657e269d8c280cc395e323079bb8434748c97ea29e92c968c22e4a851deecd"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/silver_birch_forest.json"
+hash = "e0b2b604a7dab3779d978f99c936103c029563e455eaddfd15486d537ee76ed9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/sparse_rainforest.json"
+hash = "2503145228532966982f9aa050a4947a7ccf66d362b047ab7e7ef57cdae9208c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/towering_cliffs.json"
+hash = "d4f0fb3cbc98688ad10d8017fed85c0a59eda4a0f565401d7ff754552bcfd60d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/tropical_river.json"
+hash = "560efd6fd804bd5c51321bc25ff57873ccf01784b485ef103bc6adfb28398cac"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/tropics.json"
+hash = "df9412c547b7a9735934eb59a728643d8193287225caf94a24e38dba53df6ec8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/willow_forest.json"
+hash = "b7a1687ce1a064c6c7a8d1f89bcb01c698ac9379c8899e8bce5c824d82640472"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/group/windswept_maple_forest.json"
+hash = "97dcccaf566568eeff723b69af205eff6e865fa00bc7395b6a92907d32cf1acf"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/tree/ice_spire.json"
+hash = "2ae6d875b063f8e843c2201f44e2e3ade433977593dfdb875fa633a646b1afc0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/vanilla_changes/badlands_saguaros.json"
+hash = "d405f74cbc354b622c1a87dbc9bf72de5eebcf565f1fb99f3654bd9395cd37b9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/vanilla_changes/beach_palm_trees.json"
+hash = "91dae905d4e2015ca88d67a9c6c50569f77fe5c6dd95e0a8b6b2a6e1c7a621b6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/vanilla_changes/jungle_bamboo_trees.json"
+hash = "df786cb6cb9196e7b3fe956fa352b89f82b9f1926193e4f7d92a125d89f5f204"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/regions_unexplored/worldgen/placed_feature/vanilla_changes/mangrove_flowering_lilies.json"
+hash = "88b8ec19c367086e63da71630f4cf4a4f74f38a28be6a92478761add8988f15f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/misc/desert_chillzone.json"
+hash = "f1d280f8648d2fa9b58a034d30df3ae7cc37009b9263bfcd3267e6ea6e414998"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/misc/desert_giant_torch.json"
+hash = "ec544118ee46774192dfbc90869e6f626960a81885ff05355e1dff510130289a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/misc/desert_ruins_0.json"
+hash = "e7b954eda0c0f844cf8389ba81fb3e1a0b04e9bcce8b0399151a6846f0634476"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk.json"
+hash = "6e504a3ce28ba5c463f059a65096e82d96545d2073173e9a869604c7775cc348"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk_creeper.json"
+hash = "1cdb99edd3d3bc37e29ae1deeb9889d0851d3eaa53f70fc39061d61a7dbb9eaa"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk_rare.json"
+hash = "7346c3b2e741fdf1b6664c4e361706876f1e02e5f245f4ebd1490514fad4b947"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk_ruined.json"
+hash = "893e6f722e3c75283f9fdbce5b8564bff5c9d15bd74bda80e27c95bb80997ac7"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_dry_well_lg.json"
+hash = "c4a9c505bd57350493fbb4ed3e91554c926c385ad264f9b5e63d1aa03e71d4c8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_dry_well_md.json"
+hash = "8c5b95cfd865deac7a5f6d69cb9a936746b14b2e03d08f775bfd2e4e73d5d989"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_dry_well_sm.json"
+hash = "b499ba1624d61dfdacbe9aae3b811ff339b6a77fdb036235b4606b539ad5bc6c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_well_lg.json"
+hash = "ad69ac557272418fd4110f8eb5c6d2064d5f717f3ae79ce8b7a5cd8d547184d4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_well_md.json"
+hash = "4aeed75b8698790bc2413f155b3fa85d915cb6b5c622d24541349b8c511972a3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_well_sm.json"
+hash = "af6618d13ccfbb44155dbaea187e09524d09badbca66f54ae4e0ec8db157dc9a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_wishing_well_lg.json"
+hash = "1990408f4f2174f3e68b240a031df15f08118e1506e553704a04f200f9cbb958"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_wishing_well_md.json"
+hash = "294031ba890aae09a545dc3e84c71373d0d6474b60feec31d3647d0010c02132"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/desert/wells/desert_wishing_well_sm.json"
+hash = "518293684a4e9a84d9bffbc5e51562a20b491de84ae20f1188c5d9c00b71686d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_0.json"
+hash = "6fea2bfadfc6325f729e7c7220553c6775f83c0edd1c0ed05c3a30ef58ba236c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_1.json"
+hash = "72ea467588f1568f7f4a238f206be92c002d38995994ca422b90f9866caec1b9"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_10.json"
+hash = "30e8b7d52bf288515522e64b6f560a4cf250507d1ccca0e83450a6e0fde55c9a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_2.json"
+hash = "b466f7c3ecb4d34a5a909b33f9ab28591e8bfda31008560171beaf48c2935432"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_3.json"
+hash = "ec965e7fcba88f692968a8ca176f2caa9c5361268bfc4fe3390fcb95baaca06f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_4.json"
+hash = "fa84b87806c051741f9da85726881963a8968e69c0dfb5a3d75f46120364d338"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_5.json"
+hash = "f0d20cd75fb50b32f0df2cf59a8af126134793a1979b41c2eed48adc06220537"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_6.json"
+hash = "63d129a0cf3c38f2f5dc7b9b2c637898345344cf1f1e9e6ee9905022f1887d32"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_7.json"
+hash = "9e07ff59b7e52d4130613d972a5921e1c4c9a4b7b6be43e5557b5326498bd744"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_8.json"
+hash = "3a82c8585849b224bc0448937c91004facb77c24459c920c81707c86d9e72868"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_9.json"
+hash = "abd06e0dd869cbd909c6a2d61f02ea2a0df615f4f32bbce33d9d41078d90f201"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_0.json"
+hash = "e60c0be9cde61e516b6754bf3214d3f4705844b99895abd927292bdf8c5d8c96"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_1.json"
+hash = "ab11b3519f3036a9a99999330b63ccacd95ac4305a450429525278fa2bcc0bd7"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_2.json"
+hash = "f96fc28b60c93bbeb0b8c343b6a7998208bf30a06f3df16c2de508fa72c75961"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_3.json"
+hash = "241a1ab606026589888dde1cf05ad2bcd2c1a1370c2a5288f48050c6ee510b7b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_4.json"
+hash = "7a3b35603e7dc8aed738764ab527919306b40654f5bd62761388c3236258d58f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_5.json"
+hash = "f1401497a02205b580cb2a57a57b5f8e0efd9f1f9e341ab9923bfae5c98a9f1e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_6.json"
+hash = "810fc3e2391e198296d6709b4329827db9dc9b9b06bceb5163e5b5d9db439727"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_7.json"
+hash = "956ef13c0b3d4dbf7112789f61f1cb32d668a1dd69af6061fbeccba79d7652f4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_0.json"
+hash = "509b2b3e1e149b9099fa02a64fcd1622df863440e0e8cf428e7bb061e3af9bec"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_1.json"
+hash = "c062e091c5ea2ca70e0536c12806f76269de94ab75b53bb73b4fdc01577b7040"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_10.json"
+hash = "c5efe6c004347a5a3cda10d0a7b699e3dd4d2490fbcc144db33c67bc862ed67c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_11.json"
+hash = "6bf13dc2daf9dc0d71f8155c9457ebf1a0a2d11b057b96f53af3d14c0812f729"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_12.json"
+hash = "0d4edbc844831145837910aba3d520e3b850649451e4481ce17924806c62aeb7"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_13.json"
+hash = "1868bfcb60b3370627746717002b921b5a8e66717c501f94802282e1c3f196ec"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_14.json"
+hash = "33b9c6ef98e9c5997d025e0f0ff2eb1da941788173c6b7573597940ca9143767"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_15.json"
+hash = "1884f6edf348123bce930f4c171e6a5a272f025654c06441fd32733661312e3f"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_16.json"
+hash = "02c5107a166ef6b7346d36960266b917deeb8c2bb86c746ba68402e17279d1b4"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_17.json"
+hash = "8c235e5ccab85e735a138eb8cdd97e1df97f718754c385048e19a667c0f4a620"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_18.json"
+hash = "a83381137b6a4ab82bfc44caebdd1fd741d3cd18f961b53648e545edabd4264e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_19.json"
+hash = "1261b424ddd63c393979bb5cc1cdfc83bc78a5c7dc8f2111e3dcca8974c687d0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_2.json"
+hash = "0e41277ed0980713830472da4d04940eaf778a45020d764cae9b84b191a4a339"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_20.json"
+hash = "5537d85f46e478c4cac008a40ead932d3945458a78f3021ff38bb5267ae17ee1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_21.json"
+hash = "c4c72e0494b87ba9e4eef343ff22007b59ba0abe9f6ea954f0980d41ca18783c"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_3.json"
+hash = "bc258ab85da614329d132aa3c8d2e16cbd4694b20d8b19bda586e2fd578ae2c1"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_4.json"
+hash = "38293af1b64d63de7cefb08306652fc6500c5d48cfe15e72cfd4d0376363f302"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_5.json"
+hash = "90085e33e9502980cde6ad3ed459c0b4dd1ea11e959a5de5f60c974927bdb77b"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_6.json"
+hash = "3aab476f957c8376d5e458189fdb2d2f4556162eac75a2a61b7fb7f7d1e098f3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_7.json"
+hash = "17f079b72890926dc878f45b51c299bf848d4ba5b32a4fb41a8fe7c58ad4e79e"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_8.json"
+hash = "ecb96b87374db80eb7b283a038e710e46ff0221d97142db9712c33b130d4344d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_9.json"
+hash = "cc5af98fa039fa39e1435b543ab251ffb57d2214add14d5ee378629c902f244a"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/misc/swamp_church.json"
+hash = "87446f39ecc6da4d5ff9512defac7132da016af30341866599e82aea6cdfa2d6"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/misc/swamp_ogre.json"
+hash = "1f8b24859b0df0a900dd02e0925f9c8308035ced9623f7273731b3d38ec0904d"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/pillars/swamp_pillar_0.json"
+hash = "f04a6a5764137e0e8682a279302e8f888850e3c882bee45a8524dd4e807b12e0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/pillars/swamp_pillar_1.json"
+hash = "1f5b3649787dfe20b970266761c56c8036dac4131c89596d7c69195a64b209e3"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/data/yungsextras/worldgen/placed_feature/swamp/pillars/swamp_pillar_2.json"
+hash = "63ab5f5d2a562641ec83605830338cd9859220c9137941cbf727d682d5528eb8"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/pack.mcmeta"
+hash = "4ec7766b4eb48d6fe4302bce1fd57da240ad8c1077428b41c3325c062ce389de"
+
+[[files]]
 file = "config/paxi/datapacks/arcanum_mechanica_totw_spacing/data/totw_modded/worldgen/structure_set/aether.json"
 hash = "c3eee2636487858c36508b920b9c01438630ed8648311c8021c72313213c270e"
 
@@ -425,6 +2149,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
+metafile = true
+
+[[files]]
+file = "mods/c2me.pw.toml"
+hash = "ad215cd8ecda2d49298edc6a4388948cdaeeb9b77cd9206f72c4f6f37d91558b"
 metafile = true
 
 [[files]]

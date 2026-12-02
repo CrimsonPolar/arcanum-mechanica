@@ -1,0 +1,37 @@
+{
+  "feature": "geophilic:rock/mossy_cobblestone",
+  "placement": [
+    {
+      "noise_factor": 32,
+      "noise_to_count_ratio": 2,
+      "type": "minecraft:noise_based_count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "heightmap": "WORLD_SURFACE_WG",
+      "type": "minecraft:heightmap"
+    },
+    {
+      "max_water_depth": 1,
+      "type": "minecraft:surface_water_depth_filter"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "lithostitched:in_structure",
+          "search_range": {
+            "horizontal": 8,
+            "vertical": 24
+          }
+        }
+      }
+    }
+  ]
+}

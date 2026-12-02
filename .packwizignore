@@ -4,3 +4,4 @@ instance.cfg
 *.log
 /.git
 .gitignore
+/tools

@@ -1,0 +1,34 @@
+{
+  "feature": "regions_unexplored:special/tall_hyacinth_stock",
+  "placement": [
+    {
+      "type": "minecraft:noise_based_count",
+      "noise_factor": 80.0,
+      "noise_offset": 0.3,
+      "noise_to_count_ratio": 20
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "lithostitched:in_structure",
+          "search_range": {
+            "horizontal": 8,
+            "vertical": 24
+          }
+        }
+      }
+    }
+  ]
+}
