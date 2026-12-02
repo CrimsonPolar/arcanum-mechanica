@@ -173,6 +173,14 @@ file = "config/paxi/datapacks/arcanum_mechanica_hexerei_tags/pack.mcmeta"
 hash = "bab6d44a476962dfb5c3c8bf2cb47bc93011de140ac6ed7916ab843984e964ff"
 
 [[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_nexus_tower_biomes/data/ars_additions/tags/worldgen/biome/has_structure/nexus_tower.json"
+hash = "039c1ef2f2822f76586c27f76a58f586678c4c5d36c9fa9da34eea2dcc8e9758"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_nexus_tower_biomes/pack.mcmeta"
+hash = "3d89ca9537a95268ba2cb9aef3b116311502050541acbca455ba0afb5629f3e8"
+
+[[files]]
 file = "config/paxi/datapacks/arcanum_mechanica_sapling_compat/data/arcanum_mechanica/recipe/baobab_sapling_bwg_to_ru.json"
 hash = "debf8d9e794a91e1d2bf8138dd7c2f7944ffc0f03882ab13aeed2a1b805ea188"
 

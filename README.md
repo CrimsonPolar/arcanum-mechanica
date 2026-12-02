@@ -137,6 +137,16 @@ Both mods add catfish, piranhas, and jellyfish. The `arcanum_mechanica_fish_comp
 - Naturalist catfish and piranhas are tagged as raw fish (`c:foods/raw_catfish`,
   `c:foods/raw_piranha`), so other mods' recipes accept them. Aquaculture Delight can fillet Naturalist piranhas.
 
+### Ars Additions
+
+Ars Additions places Nexus Towers in every biome that can have a ruined portal, oceans included. The tower is placed on the water surface, so in oceans it stands awkwardly in open water. The `arcanum_mechanica_nexus_tower_biomes` datapack removes every biome tagged `#minecraft:is_ocean` or `#c:is_ocean` from `#ars_additions:has_structure/nexus_tower`:
+
+| Mod | Spawn biomes removed |
+| --- | --- |
+| Minecraft | All oceans, including frozen, cold, lukewarm, warm and deep variants |
+| Oh The Biomes We've Gone | Dead Sea, Lush Stacks |
+| Regions Unexplored | Hyacinth Deeps, Rocky Reef |
+
 ### Enhanced Celestials
 
 `config/enhancedcelestials2core/translations.json`:
