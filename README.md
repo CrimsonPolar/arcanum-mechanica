@@ -53,6 +53,7 @@ Library mods that only exist to support other mods are not listed.
 
 - [**Create**](https://www.curseforge.com/projects/328085): mechanical contraptions, from simple machines to full factories.
   - [**Create Aeronautics**](https://www.curseforge.com/projects/676721) and [**Automated Logistics**](https://www.curseforge.com/projects/1537420): physics-based airships and the logistics to automate them.
+  - [**Create Loconautics**](https://www.curseforge.com/projects/1793084) physics-based trains.
   - [**Enchantment Industry**](https://www.curseforge.com/projects/688768): automated enchanting and experience handling.
   - [**Ultimate Factory**](https://www.curseforge.com/projects/978125): recipes for making resources renewable.
   - [**Aquatic Ambitions**](https://www.curseforge.com/projects/1005676): underwater machines and diving gear.
