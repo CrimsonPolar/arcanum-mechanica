@@ -30,6 +30,10 @@ Download the modpack zip (for example `Arcanum Mechanica-0.1.0-alpha.zip`) from 
 
 To update, import the zip from the new release the same way. Always back up your `saves` folder before updating.
 
+## Known Issues
+
+- **Create: Aeronautics** has a bug with Iris where the Hot Air Envelope breaks the Ponder menu when shaders are enabled. Press **K** to disable your shaders.
+
 ## Mods
 
 Library mods that only exist to support other mods are not listed.

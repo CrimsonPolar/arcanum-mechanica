@@ -25,6 +25,10 @@ file = "config/enhancedcelestials2core/translations.json"
 hash = "c92212cd280ec8e3ac7c3d809fc5c3c36f5115fb2f8e3b7386f786fdfe7934be"
 
 [[files]]
+file = "config/fallingtree.json"
+hash = "f41648fbc38cb6dcf1b8bf19a6250cf223a6634def4f86b3636062baa98e792a"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "42aa439ce06efca5a886cc802cd2c02fc45c3ebb393ed8fb9376d6d50cc7a065"
 
@@ -2437,6 +2441,11 @@ metafile = true
 [[files]]
 file = "mods/iris-flywheel-compat.pw.toml"
 hash = "b09dfb336204fb3b61342f4e5310ef57d9913b32bfa8d256b5225fc10f535cf0"
+metafile = true
+
+[[files]]
+file = "mods/iris-veil-compat.pw.toml"
+hash = "c5c1706c743c945a39fa3c0d44b37bef082be3f428bf80ed12d9686996d76475"
 metafile = true
 
 [[files]]
