@@ -2272,6 +2272,11 @@ hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
 metafile = true
 
 [[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "06c5a874ac690e50f58a517836e71b80909fcd7d244abd498ca1c403f15f2282"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true

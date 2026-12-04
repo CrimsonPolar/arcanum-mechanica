@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2978a04b219876426fff40817f01e55161965f937a76bf5ef5e9538157330c5b"
+hash = "fbb7ea568bb27316c63e204313df58418284c928a381fb73225cef7a7ef158ca"
 
 [versions]
 minecraft = "1.21.1"
