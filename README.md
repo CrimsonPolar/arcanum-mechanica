@@ -310,3 +310,5 @@ End, Aether, Twilight Forest, Everbright, Everdawn, Ratlantis, and planets):
 | --- | --- | --- |
 | `spacing` | 45 chunks | 80 chunks |
 | `separation` | 25 chunks | 40 chunks |
+
+The `arcanum_mechanica_totw_biomes` datapack keeps ice towers out of deep oceans. The ice tower's biome tag includes `#c:is_cold/overworld`, which contains the deep cold and deep frozen oceans, so ice towers could stand in open water. The datapack removes every biome tagged `#c:is_deep_ocean` from `#totw_modded:has_structure/ice_tower`.

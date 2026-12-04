@@ -1949,6 +1949,14 @@ file = "config/paxi/datapacks/arcanum_mechanica_structure_clearance/pack.mcmeta"
 hash = "4ec7766b4eb48d6fe4302bce1fd57da240ad8c1077428b41c3325c062ce389de"
 
 [[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_totw_biomes/data/totw_modded/tags/worldgen/biome/has_structure/ice_tower.json"
+hash = "504290f2915569d29cc73ef8e0b47087e3b4175c264b817c649aeb67a98231b0"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_totw_biomes/pack.mcmeta"
+hash = "2437bd968f920840a46448d4055278d55e01613364148b40f697103a2e946faa"
+
+[[files]]
 file = "config/paxi/datapacks/arcanum_mechanica_totw_spacing/data/totw_modded/worldgen/structure_set/aether.json"
 hash = "c3eee2636487858c36508b920b9c01438630ed8648311c8021c72313213c270e"
 
