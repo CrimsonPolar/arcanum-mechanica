@@ -111,7 +111,7 @@ Library mods that only exist to support other mods are not listed.
 - [**Inventory Essentials**](https://www.curseforge.com/projects/368825): faster inventory management.
 - [**Polymorph**](https://www.curseforge.com/projects/388800): choose between conflicting recipes.
 - [**Dis-Enchanting Table**](https://www.curseforge.com/projects/933354): move enchantments onto books.
-- [**Tree Harvester**](https://www.curseforge.com/projects/367178) and [**Leaves Be Gone**](https://www.curseforge.com/projects/686435): faster tree chopping
+- [**Falling Tree**](https://www.curseforge.com/projects/349559): faster tree chopping
 - [**Simplest Hammers**](https://www.curseforge.com/projects/982105) and [**Simplest Excavators**](https://www.curseforge.com/projects/983663): Adds the incredible hammer and excavator tools to mine/dig 3x3 with ease.
 - [**Chipped**](https://www.curseforge.com/projects/456956): decorative variants of vanilla blocks.
 - [**Ping Wheel**](https://www.curseforge.com/projects/734339), [**Chat Heads**](https://www.curseforge.com/projects/407206), [**Emojiful**](https://www.curseforge.com/projects/284324) and [**Essential**](https://www.curseforge.com/projects/546670): multiplayer communication and hosting.
@@ -159,6 +159,18 @@ Ars Additions places Nexus Towers in every biome that can have a ruined portal, 
 | `override_existing_translations` | `true` | `false` |
 
 This is to disable an annoying pop-up when creating a new world that asks for translations.
+
+### Falling Tree
+
+`config/fallingtree.json`
+
+| Setting | Default | Arcanum Mechanica |
+| --- | --- | --- |
+| `maxSize` | `100` | `200` |
+
+This increases the maximum size tree that can be instantaneously felled to 200 blocks. The biome mods added have trees that can be much larger than the default of 100.
+
+Friendly tip, you can prevent the felling behavior by crouching while chopping logs.
 
 ### Friends & Foes
 

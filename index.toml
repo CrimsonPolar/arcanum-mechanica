@@ -2185,11 +2185,6 @@ hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
 metafile = true
 
 [[files]]
-file = "mods/collective.pw.toml"
-hash = "19fc27f5e757666f1941531d84a6413be032367a34e795adba6b67a792a9557f"
-metafile = true
-
-[[files]]
 file = "mods/continuity.pw.toml"
 hash = "9920b3cadb064073516f8d678e09c0d13a146bc3058725d036323852e5e18f15"
 metafile = true
@@ -2360,6 +2355,11 @@ hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
 metafile = true
 
 [[files]]
+file = "mods/falling-tree.pw.toml"
+hash = "5fe387bcad2d72c9bdd7047c19fed3959dcc65e2615e188ae743c517c08209df"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
 metafile = true
@@ -2482,11 +2482,6 @@ metafile = true
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
-metafile = true
-
-[[files]]
-file = "mods/leaves-be-gone.pw.toml"
-hash = "76806236c79f5437953100c618c15aaba2c4e349e29d83113286bb808c687683"
 metafile = true
 
 [[files]]
@@ -2742,11 +2737,6 @@ metafile = true
 [[files]]
 file = "mods/totw-modded.pw.toml"
 hash = "aa0462e7d2e6b0e71e777362178a488577d2d0f2d4ab61ed705718fbb7b41607"
-metafile = true
-
-[[files]]
-file = "mods/tree-harvester.pw.toml"
-hash = "ae60c6738e7653b5c22ac83cfeef764211683df9333579c9db3b0ef840c22e52"
 metafile = true
 
 [[files]]
