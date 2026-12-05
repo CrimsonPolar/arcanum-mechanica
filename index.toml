@@ -21,10 +21,6 @@ file = "config/defaultoptions/options.txt"
 hash = "17113fefc212c705eed454fb1328c09d3a5606aaef51147556e0f8c2a04e71ed"
 
 [[files]]
-file = "config/enhancedcelestials2core/translations.json"
-hash = "c92212cd280ec8e3ac7c3d809fc5c3c36f5115fb2f8e3b7386f786fdfe7934be"
-
-[[files]]
 file = "config/fallingtree.json"
 hash = "f41648fbc38cb6dcf1b8bf19a6250cf223a6634def4f86b3636062baa98e792a"
 
@@ -2190,7 +2186,7 @@ metafile = true
 
 [[files]]
 file = "mods/continuity.pw.toml"
-hash = "9920b3cadb064073516f8d678e09c0d13a146bc3058725d036323852e5e18f15"
+hash = "4099d70bb7e8bfd3b1e526a7eb151090e7b652f51942d7d927d8910d853a93fe"
 metafile = true
 
 [[files]]
@@ -2235,7 +2231,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-better-fps.pw.toml"
-hash = "ec24850fc5b483889ac43bca926720fe80d8779aa69ec8db5e70c5a6bc57909f"
+hash = "40a0eda70974561a7ed696dfd197b871ee5b28f811f5b03c780face2cdc75343"
 metafile = true
 
 [[files]]
@@ -2280,7 +2276,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "06c5a874ac690e50f58a517836e71b80909fcd7d244abd498ca1c403f15f2282"
+hash = "d462884e125af2957dea0c0b6dd92a363c50942dc8bde89393f187de3dd554a7"
 metafile = true
 
 [[files]]
@@ -2319,21 +2315,6 @@ hash = "2e137ea0702d21a9be7943d997bedf98f2c47751a621341081020a2bb53db4ae"
 metafile = true
 
 [[files]]
-file = "mods/enhanced-celestials-2-core.pw.toml"
-hash = "8fbc17e5a447d8f5316bea846aaddba0ca3e556877bb7d85ba1b20d8d1e8441d"
-metafile = true
-
-[[files]]
-file = "mods/enhanced-celestials-2-default-lunar-events.pw.toml"
-hash = "9fcf68416506d3cc1d1dd108deea2bdc5eb4f81668bfb751a3ef096b9d59f89e"
-metafile = true
-
-[[files]]
-file = "mods/enhanced-celestials-2-shader-support.pw.toml"
-hash = "c265d5e1ab391d43217d307a3eae757d09372462406ccaf85b3e0e44f6913503"
-metafile = true
-
-[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "d2c851d1df8e16e6a5ccf759c4170b774ab6c7e99830d5bd345fa75a78642108"
 metafile = true
@@ -2351,6 +2332,11 @@ metafile = true
 [[files]]
 file = "mods/essential.pw.toml"
 hash = "cf4a74c0a7ad0488a705ef228c6c72b75497e9e3412116a84a218baf9692e271"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "f3414f55ce1eac260e00a21b73137eec9e17fe937eac98292f555348d4a63d11"
 metafile = true
 
 [[files]]
@@ -2440,12 +2426,12 @@ metafile = true
 
 [[files]]
 file = "mods/iris-flywheel-compat.pw.toml"
-hash = "b09dfb336204fb3b61342f4e5310ef57d9913b32bfa8d256b5225fc10f535cf0"
+hash = "97f34470d491dcb5c91625dcc2b5f545ce3904315b12cababaa3591b2538d189"
 metafile = true
 
 [[files]]
 file = "mods/iris-veil-compat.pw.toml"
-hash = "c5c1706c743c945a39fa3c0d44b37bef082be3f428bf80ed12d9686996d76475"
+hash = "91b53ca592bf57b9dffbded7b79fa8953bcf315a6246c309684210477d6de5ef"
 metafile = true
 
 [[files]]
@@ -2840,7 +2826,7 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-menu-tweaks-neoforge.pw.toml"
-hash = "e546b6045e17728b6812f8ddc7d18d07a71959e375e1d5d9694b643565cadc91"
+hash = "4d3378b73ec97e03ce8853592fca11c42417d9a0e38a274f813091708894dad1"
 metafile = true
 
 [[files]]
@@ -2875,5 +2861,5 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "b07466d4ede9dfa64e539242042ed6a0aeff094a4acb1901c1605b15a57c147a"
+hash = "9f6038c878121e4c49ccc1494c3f8e9f999614e089207263c9920ce5bb94cc1b"
 metafile = true

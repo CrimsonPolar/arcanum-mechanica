@@ -72,7 +72,6 @@ Library mods that only exist to support other mods are not listed.
 - [**Better Villages**](https://www.curseforge.com/projects/525480): nicer villages, pretty self explanatory.
 - [**The Twilight Forest**](https://www.curseforge.com/projects/227639): a brand new dimension with bosses and dungeons.
 - [**L_Ender's Cataclysm**](https://www.curseforge.com/projects/551586): challenging bosses and their structures.
-- [**Enhanced Celestials**](https://www.curseforge.com/projects/1621796): lunar events such as blood moons and harvest moons.
 - [**Lootr**](https://www.curseforge.com/projects/361276): every player gets their own loot from structure chests.
 - [**Waystones**](https://www.curseforge.com/projects/245755): teleport between waystones you have found.
 
@@ -98,7 +97,7 @@ Library mods that only exist to support other mods are not listed.
 
 ### Visuals
 
-- [**Iris**](https://www.curseforge.com/projects/455508) with the [**Complementary Reimagined**](https://www.curseforge.com/projects/627557) shader, and [**Enhanced Celestials Shader Support**](https://www.curseforge.com/projects/1621851).
+- [**Iris**](https://www.curseforge.com/projects/455508) with the [**Complementary Reimagined**](https://www.curseforge.com/projects/627557) shader, and [**Euphoria Patches**](https://www.curseforge.com/projects/915902).
 - [**Fresh Animations**](https://www.curseforge.com/projects/453763) and [**Fresh Animations Player Extension**](https://www.curseforge.com/projects/1281029) (through [**Entity Model Features**](https://www.curseforge.com/projects/844662) and [**Entity Texture Features**](https://www.curseforge.com/projects/568563)), [**Continuity**](https://www.curseforge.com/projects/531351) connected textures, and [**Subtle Effects**](https://www.curseforge.com/projects/1023913) ambient particles.
 - Resource packs: [**Cataclysm Reimagined**](https://www.curseforge.com/projects/1212044), [**Cubic Sun & Moon**](https://www.curseforge.com/projects/1241234), [**New Glowing Ores**](https://www.curseforge.com/projects/597127) and [**Brass-ified Create Style Ars Nouveau**](https://www.curseforge.com/projects/934703).
 
@@ -151,18 +150,6 @@ Ars Additions places Nexus Towers in every biome that can have a ruined portal, 
 | Minecraft | All oceans, including frozen, cold, lukewarm, warm and deep variants |
 | Oh The Biomes We've Gone | Dead Sea, Lush Stacks |
 | Regions Unexplored | Hyacinth Deeps, Rocky Reef |
-
-### Enhanced Celestials
-
-`config/enhancedcelestials2core/translations.json`:
-
-| Setting | Default | Arcanum Mechanica |
-| --- | --- | --- |
-| `Translation_Mode` | `AUTOMATIC` | `DISABLED` |
-| `Prompt_Language_When_Translation_Incomplete` | `true` | `false` |
-| `override_existing_translations` | `true` | `false` |
-
-This is to disable an annoying pop-up when creating a new world that asks for translations.
 
 ### Falling Tree
 
