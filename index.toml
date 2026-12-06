@@ -2320,6 +2320,11 @@ hash = "2e137ea0702d21a9be7943d997bedf98f2c47751a621341081020a2bb53db4ae"
 metafile = true
 
 [[files]]
+file = "mods/enders-delight.pw.toml"
+hash = "1598c4eaca8666404c4d1dbf117c7afff4aaa384cd3d4dc131a8a11b7dfc1616"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "d2c851d1df8e16e6a5ccf759c4170b774ab6c7e99830d5bd345fa75a78642108"
 metafile = true
@@ -2607,6 +2612,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "611f589f0874ce5db4a2241421ce4453f9efb5bedf57e3f24c039a16a0e604c5"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "628a943bfe99083e671d864aa0daefafcf1ce0beb6e95bb37d023ea372491cc5"
 metafile = true
 
 [[files]]
