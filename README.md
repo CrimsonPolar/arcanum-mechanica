@@ -60,6 +60,7 @@ Library mods that only exist to support other mods are not listed.
   - [**Create Loconautics**](https://www.curseforge.com/projects/1793084) physics-based trains.
   - [**Enchantment Industry**](https://www.curseforge.com/projects/688768): automated enchanting and experience handling.
   - [**Ultimate Factory**](https://www.curseforge.com/projects/978125): recipes for making resources renewable.
+  - [**Create Ironworks**](https://www.curseforge.com/projects/1068172): Adds new materials, along with equipment and armor. Most importantly, adds the beloved paxel.
   - [**Aquatic Ambitions**](https://www.curseforge.com/projects/1005676): underwater machines and diving gear.
   - [**Central Kitchen**](https://www.curseforge.com/projects/820977) and [**Slice & Dice**](https://www.curseforge.com/projects/659674): automated Farmer's Delight cooking.
   - [**Bells & Whistles**](https://www.curseforge.com/projects/905040), [**Connected**](https://www.curseforge.com/projects/947914), [**Copycats+**](https://www.curseforge.com/projects/968398) and [**Create Deco**](https://www.curseforge.com/projects/509285): extra components and decorative blocks.

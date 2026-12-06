@@ -2260,6 +2260,11 @@ hash = "3ed1023f1adc6e29f8fb634a494a960b60fb3316541d9feb33002d8be657962e"
 metafile = true
 
 [[files]]
+file = "mods/create-ironworks.pw.toml"
+hash = "280679815c07172ffb7c2bc66277eb95aaa9efa1fd31ea324004aef3069f06b6"
+metafile = true
+
+[[files]]
 file = "mods/create-ultimate-factory.pw.toml"
 hash = "b8761149eda05aa09fa90b3a8e0cf797faba43c08e42557cafcd55baa2c20cb3"
 metafile = true
