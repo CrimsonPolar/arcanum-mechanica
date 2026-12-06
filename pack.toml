@@ -1,6 +1,6 @@
 name = "Arcanum Mechanica"
-author = "Mason Mann"
-version = "0.1.0-alpha"
+author = "Mason (Polar)"
+version = "dev"
 pack-format = "packwiz:1.1.0"
 
 [index]
