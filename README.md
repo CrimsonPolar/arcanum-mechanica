@@ -9,7 +9,9 @@ Magic-focused modpack for Minecraft 1.21.1 on NeoForge 21.1.266.
 
 ## Installation
 
-Download the modpack zip (for example `Arcanum Mechanica-0.1.0-alpha.zip`) from the assets of the [latest release](https://github.com/CrimsonPolar/magecraft/releases/latest). You do not need to unzip it. Launchers will import the zip directly.
+Download the modpack client zip (for example `Arcanum Mechanica-0.1.0-alpha-client.zip`) from the assets of the [latest release](https://github.com/CrimsonPolar/magecraft/releases/latest). You do not need to unzip it. Launchers will import the zip directly.
+
+*Note: the server zip file is ***only*** for server hosting. It is missing key mods for the Minecraft client and should not be installed with Prism or Curseforge.*
 
 ### Prism Launcher (Recommended)
 
@@ -33,6 +35,10 @@ To update, import the zip from the new release the same way. Always back up your
 ## Known Issues
 
 - **Create: Aeronautics** has a bug with Iris where the Hot Air Envelope breaks the Ponder menu when shaders are enabled. Press **K** to disable your shaders.
+
+## Building from Source
+
+Ensure you have the [`packwiz`](https://github.com/packwiz/packwiz) cli tool installed. Navigate to the root directory of this repository and run `make`.
 
 ## Mods
 

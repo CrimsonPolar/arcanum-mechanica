@@ -1,5 +1,6 @@
 # Repo files that must not be installed into players' .minecraft
 README.md
+Makefile
 instance.cfg
 *.log
 /.git
