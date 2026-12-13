@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Arcanum Mechanica: disable Create: Ironworks copper armor recipes in favour of Vanilla Backport's copper armor"
+  }
+}

@@ -41,6 +41,26 @@ file = "config/lootr-common.toml"
 hash = "2140e12cae115baee3eaa2aa9bcf321139c16adf6baa00ea6bd41cf27710060c"
 
 [[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_copper_armor/data/create_ironworks/recipe/armor/boots/copper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_copper_armor/data/create_ironworks/recipe/armor/chestplate/copper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_copper_armor/data/create_ironworks/recipe/armor/helmet/copper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_copper_armor/data/create_ironworks/recipe/armor/leggings/copper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_copper_armor/pack.mcmeta"
+hash = "f341505096e890145f7f9aeb76ebb2dc8597f1c4fc381ef27a8cc384daae215f"
+
+[[files]]
 file = "config/paxi/datapacks/arcanum_mechanica_fish_compat/data/aquaculture/loot_table/entities/catfish.json"
 hash = "525c52422bf40b8c25c9cde7657a0f5706b1ada5871f6d0db70bc9e86a3784fb"
 
