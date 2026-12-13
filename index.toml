@@ -101,6 +101,10 @@ file = "kubejs/assets/twilightforest/lang/en_us.json"
 hash = "5dcf1c79da8e92af0543b58a108608e36e17f641ecdb901101f8a05669654962"
 
 [[files]]
+file = "kubejs/client_scripts/xp_jar_removal.js"
+hash = "be2772ff897654169d73dfec9e8e10870a1dbef13536078627a081c6f6db9158"
+
+[[files]]
 file = "kubejs/data/aquaculture/loot_table/entities/catfish.json"
 hash = "525c52422bf40b8c25c9cde7657a0f5706b1ada5871f6d0db70bc9e86a3784fb"
 
@@ -1951,6 +1955,14 @@ hash = "9510533c266bc74b8fb2a8cb5d8c9aa15e92fc19ff27c421cd60a0e0ccd79846"
 [[files]]
 file = "kubejs/server_scripts/sapling_compat.js"
 hash = "9801a24f870f171cda32b3289a6a4d284004e14114c748a5052a13ba79319323"
+
+[[files]]
+file = "kubejs/server_scripts/xp_jar_removal.js"
+hash = "741d67163feb24ea7099262dbef23f8074136daec2c154f0a6a8c48a9b21f793"
+
+[[files]]
+file = "kubejs/startup_scripts/xp_jar_removal.js"
+hash = "d56deb9fb212266ceeee3b179175ffa610f3f329a621032c27439de802b802c7"
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
