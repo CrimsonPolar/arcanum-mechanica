@@ -137,6 +137,70 @@ file = "config/paxi/datapacks/arcanum_mechanica_fish_compat/pack.mcmeta"
 hash = "45074debeee881838de03f58243ff69f4adb53f376b6b18f76cdf45eb7115c02"
 
 [[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/misc/compat/better_smithing_upgrades/diamond_hammer_smithing.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/misc/compat/better_smithing_upgrades/gold_hammer_smithing.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/misc/compat/better_smithing_upgrades/iron_hammer_smithing.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/misc/compat/better_smithing_upgrades/netherite_hammer_smithing.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/brass.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/bronze.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/bronze_tag.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/copper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/diamond.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/gold.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/iron.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/netherite_diamond.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/netherite_steel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/steel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/data/create_ironworks/recipe/tools/hammer/steel_tag.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "config/paxi/datapacks/arcanum_mechanica_hammers/pack.mcmeta"
+hash = "8534dbdde35a22a7d787f0d4490e85e2aea00a5c89590b97ebd95644559b47a4"
+
+[[files]]
 file = "config/paxi/datapacks/arcanum_mechanica_hexerei_spacing/data/arcanum_mechanica/tags/worldgen/structure_set/hexerei_baba_yaga_hut_avoid.json"
 hash = "3a417a9a9f07308065a5a933f23bf84bcce713dce6955c4a0c44b4a15a176d90"
 
