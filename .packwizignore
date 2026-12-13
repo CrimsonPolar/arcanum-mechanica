@@ -6,3 +6,4 @@ instance.cfg
 /.git
 .gitignore
 /tools
+/.claude
