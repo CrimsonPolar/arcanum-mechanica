@@ -2229,6 +2229,11 @@ hash = "592118b5e990e92f2d3ea55cd5771b3f6ffd7a92484340d6060daf3a654ac81f"
 metafile = true
 
 [[files]]
+file = "mods/ars-sky-shader-fix.pw.toml"
+hash = "0aed14bf84b515b1e99df6aa632ddf91e731dbfcfe3bfcafb58b6dedfb2f278a"
+metafile = true
+
+[[files]]
 file = "mods/ars-technica.pw.toml"
 hash = "130e60104ba3741895272ba1a2ccbddb0bec7476f5184a16eb36ad96dd9fc0cf"
 metafile = true

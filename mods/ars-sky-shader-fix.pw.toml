@@ -1,0 +1,13 @@
+name = "Ars Skyweave Shader Fix"
+filename = "arsskyfix-1.0.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "5ba525d41de97456099c6818d834b5cb78e7818d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9555442
+project-id = 1640980
