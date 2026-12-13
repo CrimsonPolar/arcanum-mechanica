@@ -1,0 +1,6 @@
+The textures in kubejs/assets/create/textures/block are from New Glowing Ores by GridExpert:
+https://www.curseforge.com/projects/597127
+
+They are licensed under CC BY-NC-SA 4.0 (see license.txt). They are unchanged.
+Arcanum Mechanica only moves the Create textures into assets/create/textures/block/,
+the folder that Create's own textures use, so the glow appears in game.

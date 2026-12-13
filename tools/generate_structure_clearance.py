@@ -1,8 +1,8 @@
-"""Regenerate the arcanum_mechanica_structure_clearance datapack.
+"""Regenerate the structure clearance overrides in kubejs/data.
 
 Worldgen features from mods can overwrite structures such as villages: trees grow
-through houses, and rocks, spikes and spires stand inside them. This datapack
-stops that in two ways:
+through houses, and rocks, spikes and spires stand inside them. These overrides
+stop that in two ways:
 
 1. Oh The Trees You'll Grow trees (used by Oh The Biomes We've Gone) skip a tree
    when one of its logs would replace a block inside a structure, but only if the
@@ -16,7 +16,11 @@ stops that in two ways:
    decided before any feature is placed, so this also catches features placed
    before structures, such as Oh The Biomes We've Gone's ice spikes. Feature
    types this script does not know are filtered by default, so new mods are
-   covered when the datapack is regenerated.
+   covered when the overrides are regenerated.
+
+This script owns every worldgen/configured_feature and worldgen/placed_feature
+file under kubejs/data: it deletes them all before writing the new set, so do not
+put hand-written feature overrides there.
 
 Run again after adding, removing or updating a worldgen mod, then `packwiz refresh`:
     python3 tools/generate_structure_clearance.py path/to/instance/mods
@@ -30,8 +34,8 @@ import zipfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-DATAPACKS = REPO / "config/paxi/datapacks"
-PACK = DATAPACKS / "arcanum_mechanica_structure_clearance"
+KUBEJS = REPO / "kubejs"
+OWNED_DIRS = ("worldgen/configured_feature", "worldgen/placed_feature")
 
 # Feature types that only place blocks into air or replaceable blocks, or are too
 # small to matter. Anything else on the surface is kept clear of structures.
@@ -217,21 +221,18 @@ def is_surface(placement):
     return any(m.get("type") == "minecraft:heightmap" and m.get("heightmap") in SURFACE_HEIGHTMAPS for m in placement)
 
 
-def overridden_elsewhere(path):
-    """True if another of the pack's datapacks already overrides this file."""
-    return any((pack / path).exists() for pack in DATAPACKS.iterdir() if pack != PACK and pack.is_dir())
-
-
 def write(path, value):
-    out = PACK / path
+    out = KUBEJS / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(value, indent=2) + "\n")
 
 
 def main(mods_dir):
     data, top_level, duplicates = read_worldgen(mods_dir)
-    if (PACK / "data").exists():
-        shutil.rmtree(PACK / "data")
+    for namespace in (KUBEJS / "data").glob("*"):
+        for owned in OWNED_DIRS:
+            if (namespace / owned).exists():
+                shutil.rmtree(namespace / owned)
 
     trees = 0
     for key, (_, path, feature) in sorted(data["configured_feature"].items()):
@@ -251,7 +252,7 @@ def main(mods_dir):
         unsafe = sorted(t for t in leaf_types(placed["feature"], data) if t not in SAFE_TYPES)
         if not unsafe:
             continue
-        if key in duplicates or overridden_elsewhere(path):
+        if key in duplicates:
             print(f"warning: {key} is defined more than once, left unchanged", file=sys.stderr)
             continue
         horizontal = LARGE_CLEARANCE if any(LARGE_TYPE.search(t) for t in unsafe) else DEFAULT_CLEARANCE

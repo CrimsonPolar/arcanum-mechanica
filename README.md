@@ -132,11 +132,11 @@ Library mods that only exist to support other mods are not listed.
 ## Configuration changes
 
 Arcanum Mechanica changes the settings below. Settings that are not listed use the mod's default value.
-Paxi loads the datapacks in `config/paxi/datapacks` into every world automatically.
+Data and resource changes are made with KubeJS and apply to every world automatically. Recipes and tags are scripts in `kubejs/server_scripts`. Loot table, worldgen and biome tag overrides are JSON files in `kubejs/data`, and textures and names are in `kubejs/assets`.
 
 ### Aquaculture 2 and Naturalist
 
-Both mods add catfish, piranhas, and jellyfish. The `arcanum_mechanica_fish_compat` datapack removes the conflict, preferring the naturalist mobs:
+Both mods add catfish, piranhas, and jellyfish. `kubejs/server_scripts/fish_compat.js` and the Aquaculture and Naturalist loot table and biome modifier overrides in `kubejs/data` remove the conflict, preferring the naturalist mobs:
 
 - Aquaculture catfish, piranhas, and jellyfish do not spawn. Naturalist's versions spawn instead.
 - Fishing with Aquaculture gives Naturalist catfish and piranhas instead of Aquaculture's.
@@ -150,7 +150,7 @@ Both mods add catfish, piranhas, and jellyfish. The `arcanum_mechanica_fish_comp
 
 ### Ars Additions
 
-Ars Additions places Nexus Towers in every biome that can have a ruined portal, oceans included. The tower is placed on the water surface, so in oceans it stands awkwardly in open water. The `arcanum_mechanica_nexus_tower_biomes` datapack removes every biome tagged `#minecraft:is_ocean` or `#c:is_ocean` from `#ars_additions:has_structure/nexus_tower`:
+Ars Additions places Nexus Towers in every biome that can have a ruined portal, oceans included. The tower is placed on the water surface, so in oceans it stands awkwardly in open water. `kubejs/data/ars_additions/tags/worldgen/biome/has_structure/nexus_tower.json` removes every biome tagged `#minecraft:is_ocean` or `#c:is_ocean` from `#ars_additions:has_structure/nexus_tower`:
 
 | Mod | Spawn biomes removed |
 | --- | --- |
@@ -188,11 +188,11 @@ Vanilla Backport provides the copper golem and crab mobs instead.
 
 ### Hexerei
 
-The `arcanum_mechanica_hexerei_tags` datapack gives the mahogany, willow, and witch hazel chests the missing `c:chests/wooden` block and item tags. Sophisticated Storage needs this tag to upgrade the chests. Lootr has been configured to not replace them in structures, see [Lootr](#lootr).
+`kubejs/server_scripts/hexerei_tags.js` gives the mahogany, willow, and witch hazel chests the missing `c:chests/wooden` block and item tags. Sophisticated Storage needs this tag to upgrade the chests. Lootr has been configured to not replace them in structures, see [Lootr](#lootr).
 
 Hexerei adds more storage blocks than these chests, but they did not get the same treatment because they have unique storage interfaces. This makes them incompatible with Lootr's replacement and Sohpisticated Storage's upgrades.
 
-The `arcanum_mechanica_hexerei_spacing` datapack stops Hexerei's structures from generating on top of villages. It switches each Hexerei structure set to YUNG's API's `yungsapi:enhanced_random_spread` placement, which can avoid several structure sets at once. Spacing, separation, and salt are unchanged.
+The structure set overrides in `kubejs/data/hexerei`, with the structure set tags in `kubejs/data/arcanum_mechanica`, stop Hexerei's structures from generating on top of villages. It switches each Hexerei structure set to YUNG's API's `yungsapi:enhanced_random_spread` placement, which can avoid several structure sets at once. Spacing, separation, and salt are unchanged.
 
 | Structure set | Avoids (within 10 chunks) |
 | --- | --- |
@@ -200,7 +200,7 @@ The `arcanum_mechanica_hexerei_spacing` datapack stops Hexerei's structures from
 | `witch_hut` | Villages, Dark Coven |
 | `baba_yaga_hut`, `owl_post_office` | Villages, Nature Coven |
 
-In Hexerei, the Witch Hut already avoided the Dark Coven, and the Baba Yaga Hut and Owl Post Office already avoided the Nature Coven. The datapack keeps those rules and adds villages.
+In Hexerei, the Witch Hut already avoided the Dark Coven, and the Baba Yaga Hut and Owl Post Office already avoided the Nature Coven. The overrides keep those rules and add villages.
 
 ### Lootr
 
@@ -214,13 +214,13 @@ Lootr does not convert containers that use Hexerei's loot tables, so the chests 
 
 ### New Glowing Ores
 
-New Glowing Ores ships its Create glow textures in `assets/create/textures/` instead of `assets/create/textures/block/`, next to Create's own textures, so zinc ore does not glow. The `arcanum_mechanica_glowing_ores_fix` resource pack in `config/paxi/resourcepacks` contains copies of those textures at the correct paths:
+New Glowing Ores ships its Create glow textures in `assets/create/textures/` instead of `assets/create/textures/block/`, next to Create's own textures, so zinc ore does not glow. `kubejs/assets/create/textures/block` contains copies of those textures at the correct paths:
 
 - `zinc_ore_e.png`
 - `deepslate_zinc_ore_e.png`
 - `raw_zinc_block_e.png`
 
-The textures are by GridExpert and are unchanged. They are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the pack includes the license and a credits file. This fix pack will be removed once New Glowing Ores puts the textures in the right folder.
+The textures are by GridExpert and are unchanged. They are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the license and a credits file are in `kubejs/assets/create/new_glowing_ores`. This fix will be removed once New Glowing Ores puts the textures in the right folder.
 
 ### Oh the Biomes We've Gone
 
@@ -238,7 +238,7 @@ Disables the Redwood Thicket because Regions Unexplored has its own Redwoods and
 
 ### Sapling conversions
 
-Some trees and their biomes were duplicated in the included mods. The `arcanum_mechanica_sapling_compat` datapack adds shapeless recipes that turn one mod's sapling into the other's in both directions. This is so that all wood variants are accessible, even if they don't spawn naturally.
+Some trees and their biomes were duplicated in the included mods. `kubejs/server_scripts/sapling_compat.js` adds shapeless recipes that turn one mod's sapling into the other's in both directions. This is so that all wood variants are accessible, even if they don't spawn naturally.
 
 | Sapling | Mods |
 | --- | --- |
@@ -256,7 +256,7 @@ Both mods' pines and mahoganies grow in the world.
 
 ### Wood names
 
-Some wood types are added by more than one mod, and all versions are kept. To tell them apart, the `arcanum_mechanica_wood_names` resource pack in `config/paxi/resourcepacks` renames each mod's blocks and items (English only):
+Some wood types are added by more than one mod, and all versions are kept. To tell them apart, the language files in `kubejs/assets` rename each mod's blocks and items (English only):
 
 | Wood | Mod | Name |
 | --- | --- | --- |
@@ -294,12 +294,12 @@ Disables mobs from spawning with backpacks. These backpacks always have the Juke
 
 ### Structure clearance
 
-Worldgen features from mods can generate inside structures. For example, trees grow through village houses, and boulders, ice spikes and spires stand inside them. The `arcanum_mechanica_structure_clearance` datapack prevents this for Oh the Biomes We've Gone, Regions Unexplored, Geophilic, YUNG's Extras, Naturalist and Ars Nouveau/Ars Elemental features:
+Worldgen features from mods can generate inside structures. For example, trees grow through village houses, and boulders, ice spikes and spires stand inside them. The `configured_feature` and `placed_feature` overrides in `kubejs/data` prevent this for Oh the Biomes We've Gone, Regions Unexplored, Geophilic, YUNG's Extras, Naturalist and Ars Nouveau/Ars Elemental features:
 
-- **Oh the Biomes We've Gone trees.** Oh The Trees You'll Grow skips a tree when one of its logs would replace a structure block, but only if the tree's `can_logs_place_filter` rejects that block. Oh the Biomes We've Gone sets that filter to `minecraft:true` on 278 of its trees, so the check never skipped any. The datapack sets it to `minecraft:replaceable`, so these trees still grow right up to structures without growing through them.
+- **Oh the Biomes We've Gone trees.** Oh The Trees You'll Grow skips a tree when one of its logs would replace a structure block, but only if the tree's `can_logs_place_filter` rejects that block. Oh the Biomes We've Gone sets that filter to `minecraft:true` on 278 of its trees, so the check never skipped any. The overrides set it to `minecraft:replaceable`, so these trees still grow right up to structures without growing through them.
 - **Everything else on the surface.** 152 surface features that are not known to place blocks only into air get a final placement filter, `not(lithostitched:in_structure)`. That filter skips the feature when a structure piece is within 8 blocks of it horizontally, 16 blocks for large ones such as giant trees and spires, and 24 blocks vertically. This includes rocks, boulders, spikes, spires, basalt columns, fallen trees, Regions Unexplored trees, giant pumpkins, ant hills and YUNG's Extras desert and swamp decorations. Structure layouts are chosen before features generate, so the filter also catches features that generate before structures, such as Oh the Biomes We've Gone's ice spikes. Vanilla features, flowers, grass and other small plants are unchanged.
 
-`tools/generate_structure_clearance.py` builds the datapack from the mod jars. Feature types it doesn't recognize are kept clear of structures by default, so a newly added worldgen mod is covered once the datapack is regenerated. After adding, removing or updating a worldgen mod, run `python3 tools/generate_structure_clearance.py <instance>/mods` and then `packwiz refresh`.
+`tools/generate_structure_clearance.py` builds these overrides from the mod jars. It owns every `worldgen/configured_feature` and `worldgen/placed_feature` file in `kubejs/data` and replaces them all when it runs. Feature types it doesn't recognize are kept clear of structures by default, so a newly added worldgen mod is covered once the overrides are regenerated. After adding, removing or updating a worldgen mod, run `python3 tools/generate_structure_clearance.py <instance>/mods` and then `packwiz refresh`.
 
 ### Subtle Effects
 
@@ -313,7 +313,7 @@ Disables the unconfigured rarity particles that Subtle Effects has on by default
 
 ### Towers of the Wild
 
-The `arcanum_mechanica_totw_spacing` datapack makes towers rarer in every dimension (overworld, Nether,
+The structure set overrides in `kubejs/data/totw_modded/worldgen/structure_set` make towers rarer in every dimension (overworld, Nether,
 End, Aether, Twilight Forest, Everbright, Everdawn, Ratlantis, and planets):
 
 | Setting | Default | Arcanum Mechanica |
@@ -321,4 +321,4 @@ End, Aether, Twilight Forest, Everbright, Everdawn, Ratlantis, and planets):
 | `spacing` | 45 chunks | 80 chunks |
 | `separation` | 25 chunks | 40 chunks |
 
-The `arcanum_mechanica_totw_biomes` datapack keeps ice towers out of deep oceans. The ice tower's biome tag includes `#c:is_cold/overworld`, which contains the deep cold and deep frozen oceans, so ice towers could stand in open water. The datapack removes every biome tagged `#c:is_deep_ocean` from `#totw_modded:has_structure/ice_tower`.
+`kubejs/data/totw_modded/tags/worldgen/biome/has_structure/ice_tower.json` keeps ice towers out of deep oceans. The ice tower's biome tag includes `#c:is_cold/overworld`, which contains the deep cold and deep frozen oceans, so ice towers could stand in open water. The override removes every biome tagged `#c:is_deep_ocean` from `#totw_modded:has_structure/ice_tower`.
